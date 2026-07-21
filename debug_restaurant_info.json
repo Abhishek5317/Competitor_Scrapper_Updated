@@ -1,0 +1,72 @@
+{
+  "id": "355000",
+  "name": "Pizza Hut",
+  "city": "10459",
+  "slugs": {
+    "restaurant": "pizza-hut-sec-104-noida-noida-expressway",
+    "city": "noida-1"
+  },
+  "cloudinaryImageId": "RX_THUMBNAIL/IMAGES/VENDOR/2026/6/15/2660f246-fe64-4e90-9e9f-1afc011ad2e0_355000.JPG",
+  "address": "Plot No.002 And 003, Ground Floor, Block KM, Sector 104, Gautam Buddha Nagar, Noida, Uttar Pradesh",
+  "locality": "Sector 104",
+  "areaName": "Sector 104",
+  "costForTwo": "35000",
+  "costForTwoMessage": "\u20b9350 FOR TWO",
+  "cuisines": [
+    "Pizzas"
+  ],
+  "avgRating": 4.1,
+  "feeDetails": {},
+  "parentId": "721",
+  "avgRatingString": "4.1",
+  "totalRatingsString": "3.8K+",
+  "sla": {
+    "deliveryTime": 22,
+    "minDeliveryTime": 20,
+    "maxDeliveryTime": 25,
+    "lastMileTravel": 1.8,
+    "serviceability": "SERVICEABLE",
+    "rainMode": "RAIN_MODE_NONE",
+    "slaString": "20-25 MINS",
+    "lastMileTravelString": "1.8 km",
+    "iconType": "ICON_TYPE_EMPTY"
+  },
+  "availability": {
+    "opened": true,
+    "restaurantClosedMeta": {}
+  },
+  "badges": {},
+  "aggregatedDiscountInfoV3": {
+    "header": "ITEMS",
+    "subHeader": "AT \u20b999",
+    "logoCtx": {
+      "text": "BENEFITS"
+    }
+  },
+  "ratingSlab": "RATING_SLAB_5",
+  "orderabilityCommunication": {
+    "title": {},
+    "subTitle": {},
+    "message": {},
+    "customIcon": {},
+    "commsStyling": {}
+  },
+  "cartOrderabilityNudgeBanner": {
+    "parameters": {},
+    "presentation": {}
+  },
+  "externalRatings": {
+    "aggregatedRating": {
+      "rating": "4.1",
+      "ratingCount": "697"
+    },
+    "source": "GOOGLE",
+    "sourceIconImageId": "v1704440323/google_ratings/rating_google_tag"
+  },
+  "ratingsDisplayPreference": "RATINGS_DISPLAY_PREFERENCE_SHOW_SWIGGY",
+  "featuredSectionInfo": {
+    "sectionTitle": "More"
+  },
+  "showEoOffer": true,
+  "priceComparisonComms": {}
+}

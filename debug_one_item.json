@@ -1,0 +1,108 @@
+{
+  "id": "84736129",
+  "name": "Punjabi Butter Chicken Mac N Cheese Pasta",
+  "category": "Pastas, Lasagnas & Quesedilla",
+  "description": "(100% Safely Cooked Chicken) Macaroni pasta laden with cheese sauce and topped with mozzarella cheese with delicious butter chicken filling, a fusion that is unmatched. (Energy: 713KCal, Carbohydrates: 50gm, Proteins: 33gm, Fats: 42gm, Sodium: 952mg)",
+  "imageId": "FOOD_CATALOG/IMAGES/CMS/2025/4/23/6fe651b8-9ee0-43ce-a109-856a141111f8_df1064c9-167a-4344-9ce6-03adde4f5093.jpeg",
+  "inStock": 1,
+  "price": 36900,
+  "variants": {},
+  "variantsV2": {},
+  "addons": [
+    {
+      "groupId": "214487996",
+      "groupName": "Make it a meal",
+      "choices": [
+        {
+          "id": "129016593",
+          "name": "Fries + Lemon Soda (Save Rs 39)",
+          "price": 11900,
+          "inStock": 1,
+          "isVeg": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "129016595",
+          "name": "Fries + Regular Coke (Save Rs 27)",
+          "price": 14900,
+          "inStock": 1,
+          "isVeg": 1,
+          "isEnabled": 1
+        }
+      ],
+      "maxAddons": 2,
+      "maxFreeAddons": -1
+    },
+    {
+      "groupId": "214487997",
+      "groupName": "Choose Add Ons",
+      "choices": [
+        {
+          "id": "100229073",
+          "name": "Coca-Cola (475 ML)",
+          "price": 5700,
+          "inStock": 1,
+          "isVeg": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "100229070",
+          "name": "Cheesy Dip",
+          "price": 3000,
+          "inStock": 1,
+          "isVeg": 1,
+          "isEnabled": 1
+        },
+        {
+          "id": "100229074",
+          "name": "Molten Lava Cake",
+          "price": 12000,
+          "isVeg": 1,
+          "isEnabled": 1
+        }
+      ],
+      "maxAddons": 3,
+      "maxFreeAddons": -1
+    }
+  ],
+  "itemAttribute": {
+    "vegClassifier": "NONVEG"
+  },
+  "ribbon": {},
+  "type": "ITEM",
+  "itemBadge": {},
+  "badgesV2": {},
+  "ratings": {
+    "aggregatedRating": {
+      "rating": "5.0",
+      "ratingCount": "5 ratings",
+      "ratingCountV2": "5"
+    },
+    "ratingsPresentationConfig": {
+      "bgGradient": {
+        "colours": [
+          "#C8F9E5",
+          "#00FFFFFF"
+        ],
+        "gradientDirection": "GRADIENT_DIRECTION_LEFT_TO_RIGHT"
+      },
+      "ratingIconColor": "rating_very_good",
+      "ratingTextColor": "rating_very_good",
+      "ratingCountTextColor": "rating_very_good",
+      "ratingFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD",
+      "ratingCountFontName": "FONT_NAME_V2_OVERLINE_NEUTRAL_BOLD"
+    }
+  },
+  "itemPriceStrikeOff": true,
+  "parentId": "22891967",
+  "menuFilterIds": [
+    "NONVEG",
+    "offer",
+    "toprated"
+  ],
+  "priceComparisonComms": {},
+  "instrumentationMetaMap": {
+    "swiggy_listing_price": "36900",
+    "swiggy_final_price": "0"
+  }
+}

@@ -1,0 +1,1728 @@
+{
+  "restaurant": "Domino's Pizza",
+  "date": "2026-06-23T10:11:54.648Z",
+  "products": [
+    {
+      "name": "Paneer Maxxx Tandoori Twist",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Maxxx Makhani Fusion",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Maxxx Garlic Ranch",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Maxxx - Tandoori",
+      "price": 329,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Maxxx - BBQ",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Maxxx - Shawarma",
+      "price": 329,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cappuccino",
+      "price": 60,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Latte",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mocha",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Americano",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Coffee",
+      "price": 89,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Coffee Frappe",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mocha Frappe",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Strawberry Shake",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Tart",
+      "price": 50,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Truffle Mushroom Tart",
+      "price": 50,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Tart",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Cheesy Toasty",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Chip Muffin",
+      "price": 50,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chocolate Shake",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Cheese Toasty",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Keema Tart",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Garlic Bread",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Classic Veg Pizza (Reg)",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Classic Truffle Veg Pizza (Reg)",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Creamy Truffle Mushroom Pizza (Reg)",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Pesto Veggie Pizza (Reg)",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Classic Truffle Pepperoni Pizza (Reg)",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Chicken Pepperoni Pizza (Reg)",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Pesto Chicken Pizza (Reg)",
+      "price": 469,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Creamy Truffle Chicken Pizza (Reg)",
+      "price": 469,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Classic Veg Pizza (Med)",
+      "price": 569,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Classic Truffle Veg Pizza (Med)",
+      "price": 569,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Creamy Truffle Mushroom Pizza (Med)",
+      "price": 619,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Pesto Veggie Pizza (Med)",
+      "price": 619,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Classic Truffle Pepperoni Pizza (Med)",
+      "price": 619,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Chicken Pepperoni Pizza (Med)",
+      "price": 619,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Pesto Chicken Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sourdough Slim Creamy Truffle Chicken Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Keema & Onion with Desi Makhani Sauce",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer, Onion & Capsicum with Desi Makhani Sauce",
+      "price": 139,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Non Veg Loaded",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Loaded",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer & Capsicum with Videshi Hot Sauce",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Capsicum & Red Paprika with Videshi Hot Sauce",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepper Barbecue Chicken",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Golden Corn",
+      "price": 89,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Onion",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic",
+      "price": 49,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Double Cheese Margherita Pizza",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fresh Veggie Pizza",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese n Corn Pizza",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Peppy Paneer Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Chicken Sausage Pizza",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepper Barbecue Chicken Pizza",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spiced Double Chicken",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Golden Delight Pizza",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Pizza",
+      "price": 389,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Peppy Paneer Cheese Burst",
+      "price": 361,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Farmhouse Cheese Burst",
+      "price": 351,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Paradise Cheese Burst",
+      "price": 361,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Cheese Burst",
+      "price": 201,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spiced Double Chicken Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mexican Green Wave Cheese Burst",
+      "price": 361,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepper Barbecue Chicken Cheese Burst",
+      "price": 341,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Indi Tandoori Paneer Cheese Burst",
+      "price": 421,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Indi Chicken Tikka Cheese Burst",
+      "price": 481,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Margherita Cheese Burst",
+      "price": 301,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese n Corn Cheese Burst",
+      "price": 301,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Golden Delight Cheese Burst",
+      "price": 401,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Fiesta Cheese Burst",
+      "price": 431,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fresh Veggie Cheese Burst",
+      "price": 311,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Cheese Burst",
+      "price": 471,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Achari Do Pyaza Cheese Burst",
+      "price": 291,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "The 5 Chicken Feast Cheese Burst",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage Cheese Burst",
+      "price": 301,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Pizza - Veg",
+      "price": 799,
+      "originalPrice": 1669,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Cheeseburst - Veg",
+      "price": 999,
+      "originalPrice": 2149,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Lavaburst - Veg",
+      "price": 1199,
+      "originalPrice": 2379,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Tandoori Cheeseburst - Veg",
+      "price": 1199,
+      "originalPrice": 2179,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Korean Cheeseburst - Veg",
+      "price": 1199,
+      "originalPrice": 2179,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Pizza - Non Veg",
+      "price": 999,
+      "originalPrice": 2199,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Cheeseburst - Non Veg",
+      "price": 1199,
+      "originalPrice": 2679,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Lavaburst - Non Veg",
+      "price": 1399,
+      "originalPrice": 2909,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Tandoori Cheeseburst - Non Veg",
+      "price": 1399,
+      "originalPrice": 2809,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Korean Cheeseburst - Non Veg",
+      "price": 1399,
+      "originalPrice": 2809,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big 6in1 Pizza – Cheese Carnival",
+      "price": 999,
+      "originalPrice": 1499,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Saucy Boneless Chicken - Peri Peri",
+      "price": 190.91,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Saucy Chicken Pops - Peri Peri",
+      "price": 150.91,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Juicy Boneless Chicken",
+      "price": 159,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Grilled Wings Signature Garlic",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Grilled Wings Lemon Pepper",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Grilled wings Southern Spice",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spicy Chicken Pops",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spicy Chicken Bombs",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Platter for 2-Peri Peri Dip",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Platter for 4-Peri Peri Dip",
+      "price": 759,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Platter for 4-Cream & Onion Dip",
+      "price": 759,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Platter for 2-Cream & Onion Dip",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Saucy Boneless Chicken - Cream & Onion",
+      "price": 190.91,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Saucy Chicken Pops - Cream & Onion",
+      "price": 150.91,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garlic Cheesiken",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Hot & Fiery Cheesiken",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Chicken Burst Pizza (Reg)",
+      "price": 359,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Shawarma Chicken Burst Pizza (Reg)",
+      "price": 359,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Chicken Burst Pizza (Reg)",
+      "price": 359,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Southern Spice Chicken Burst Pizza (Reg)",
+      "price": 359,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Chicken Burst Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Chicken Burst Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Shawarma Chicken Burst Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Southern Spice Chicken Burst Pizza (Med)",
+      "price": 669,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "SD Garlic Bread + Cheesy Dip",
+      "price": 247.57,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Dip",
+      "price": 29.52,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Paneer Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fiery Corn & Jalapeno Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fiery Paneer Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Corn & Jalapeno Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Stuffed Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Pepperoni Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tomato Ketchup",
+      "price": 2.19,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Paneer Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Pepperoni Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Stuffed Garlic Bread",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Fiery Pepperoni Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Corn & Jalapeno Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garlic Breadsticks",
+      "price": 99,
+      "originalPrice": 129,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Paneer Tikka Stuffed Garlic Bread",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Peri Peri Dip",
+      "price": 39.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garlic Breadsticks + Cheesy Dip",
+      "price": 149.52,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garlic Breadsticks + Beverage",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cream and Onion Dip",
+      "price": 39.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Paradise Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Farmhouse Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Mexican Green Wave Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Extravaganza Pizza",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Overload",
+      "price": 379,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Fiesta Pizza",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Dominator Pizza",
+      "price": 379,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Non Veg Supreme Pizza",
+      "price": 379,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "The 5 Chicken Feast Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Taco Mexicana Veg",
+      "price": 155,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Loaded Chicken Taco",
+      "price": 205,
+      "originalPrice": 410,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Loaded Veg Taco",
+      "price": 175,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Taco Mexicana Non Veg",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Loaded Veg Taco (Single)",
+      "price": 94,
+      "originalPrice": 190,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Taco Mexicana Veg (Single)",
+      "price": 79,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Parcel",
+      "price": 50,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Parcel",
+      "price": 60,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Loaded Chicken Parcel",
+      "price": 65,
+      "originalPrice": 150,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Burger Pizza - Classic Veg",
+      "price": 121,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Loaded Paneer Parcel",
+      "price": 59,
+      "originalPrice": 150,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Burger Pizza - Classic Non Veg",
+      "price": 161,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Burger Pizza - Premium Veg",
+      "price": 151,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Peppy Paneer",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Farmhouse",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Veg Paradise",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn & Cheese Volcano",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano BBQ Chicken",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Chicken Delight",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Double Chicken",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Blazing Chicken",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Special Party for 4 (Veg) @Rs. 180 off",
+      "price": 1059.28,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pizza Party for 4 (Veg) @Rs. 180 Off",
+      "price": 1059,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Party for 4 (Veg) @Rs. 130 off",
+      "price": 869,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Extravaganza Party for 2 (Veg) @Rs. 110 off",
+      "price": 779.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dominator Party for 2 (Non-Veg) @Rs. 140 off",
+      "price": 819.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Special Party for 2 (Veg) @Rs. 105 off",
+      "price": 639.3,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Match Day Veg Combo @Rs. 110 off",
+      "price": 769.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Special Party for 2 (Non-Veg) @Rs. 115 off",
+      "price": 719.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Party for 2 (Non-Veg) @Rs. 85 off",
+      "price": 589.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Party for 2 (Veg) @Rs. 75 off",
+      "price": 509.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dominator Party for 4 (Non-Veg) @Rs. 300 off",
+      "price": 1239.28,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big Celebration Combo – Cheese Fest",
+      "price": 1199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big Celebration Combo - Veg",
+      "price": 999,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Big Big Celebration Combo - Non Veg",
+      "price": 1199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 2: Pepper BBQ Chicken & Spiced Double Chicken",
+      "price": 649.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 4: Veg Extravaganza & Indi Tandoori Paneer",
+      "price": 1238.8,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 4: Margherita & Peppy Paneer",
+      "price": 838.8,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 2: Farmhouse & Veg Extravaganza",
+      "price": 669.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 4: Veg Cheesy Pizza",
+      "price": 819,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 4: Non Veg Pizza Mania Value",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meal for 2: Veg Paradise & Farmhouse",
+      "price": 619.14,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Achari Do Pyaza Pizza",
+      "price": 209,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Indi Tandoori Paneer Pizza",
+      "price": 339,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Indi Chicken Tikka Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake Gift Hamper",
+      "price": 357,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake + Beverage",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Red Velvet Lava Cake",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake",
+      "price": 99,
+      "originalPrice": 119,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Choco Mousse",
+      "price": 70,
+      "originalPrice": 79,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Blueberry Mousse",
+      "price": 70,
+      "originalPrice": 79,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Butterscotch Mousse",
+      "price": 70,
+      "originalPrice": 79,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Butterscotch Mousse Cake",
+      "price": 113.33,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Cold Coffee 300 ml",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mini Coke 255ml",
+      "price": 46.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Coca Cola 475ml",
+      "price": 66.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Thums Up Can 330ml",
+      "price": 66.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Coca Cola Zero Sugar 330ml",
+      "price": 66.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "B Natural Alphonsos from Ratnagiri (300 ml)",
+      "price": 66.67,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Packaged Water 500ml",
+      "price": 28.57,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sprite 475ml",
+      "price": 66.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fanta 475ml",
+      "price": 66.66,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Pizza Mania",
+      "price": 49,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Pizza Regular",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Capsicum & Red Paprika Pizza Mania",
+      "price": 75,
+      "originalPrice": 99,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer & Capsicum Pizza Mania",
+      "price": 74,
+      "originalPrice": 109,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Golden Corn Pizza Mania",
+      "price": 75,
+      "originalPrice": 89,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage Pizza Mania",
+      "price": 74,
+      "originalPrice": 109,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepper Barbecue Chicken Pizza Mania",
+      "price": 99,
+      "originalPrice": 119,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Onion Fresh Pan",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Fresh Pan",
+      "price": 75,
+      "originalPrice": 79,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Golden Corn",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Chicken Golden Delight",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Veg Paradise",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Blazing Chicken & Paprika",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava – Farmhouse",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Pepper BBQ Chicken",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava - Peppy Paneer",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Lava -  Spiced Double Chicken",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Peppy Paneer: Xtravaganza Meal",
+      "price": 319,
+      "originalPrice": 702.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Veggie Paradise: Xtravaganza Meal",
+      "price": 319,
+      "originalPrice": 702.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Pepper BBQ Chicken: Xtravaganza Meal",
+      "price": 319,
+      "originalPrice": 682.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Burst Peppy Paneer: Xtravaganza Meal",
+      "price": 369,
+      "originalPrice": 782.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Burst Veggie Paradise: Xtravaganza Meal",
+      "price": 369,
+      "originalPrice": 782.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Burst Pepper BBQ Chicken: Xtravaganza Meal",
+      "price": 369,
+      "originalPrice": 762.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Chicken Burst: Xtravaganza Meal",
+      "price": 369,
+      "originalPrice": 782.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Shawarma Chicken Burst: Xtravaganza Meal",
+      "price": 369,
+      "originalPrice": 782.7,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Peppy Paneer: Xtravaganza Meal for 2",
+      "price": 519,
+      "originalPrice": 1017.4,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Veggie Paradise: Xtravaganza Meal for 2",
+      "price": 519,
+      "originalPrice": 1017.4,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Volcano Pepper BBQ Chicken: Xtravaganza Meal for 2",
+      "price": 519,
+      "originalPrice": 1067.4,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Pepper BBQ Chicken Pizza",
+      "price": 151,
+      "originalPrice": 263.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Chicken Sausage Pizza",
+      "price": 151,
+      "originalPrice": 253.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Classic Pizza",
+      "price": 151,
+      "originalPrice": 193.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Onion Pizza",
+      "price": 151,
+      "originalPrice": 213.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Veg Loaded Pizza",
+      "price": 211,
+      "originalPrice": 333,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "5 Course Meal: Non Veg Loaded Pizza",
+      "price": 211,
+      "originalPrice": 363,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Cheese Bowl-Cano",
+      "price": 178,
+      "originalPrice": 359,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Cheese Bowl-Cano",
+      "price": 148,
+      "originalPrice": 299,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Cheese Bowl-Cano",
+      "price": 178,
+      "originalPrice": 359,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Crunchy Masala Strips with Cheesy Dip",
+      "price": 119,
+      "originalPrice": 239,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Wings Cheese Bowl-Cano Combo",
+      "price": 299,
+      "originalPrice": 507.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Cheese Bowl-Cano Combo",
+      "price": 279,
+      "originalPrice": 587.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Cheese Bowl-Cano Combo",
+      "price": 249,
+      "originalPrice": 527.05,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pops Cheese Bowl-Cano Combo",
+      "price": 299,
+      "originalPrice": 487.05,
+      "hasOffer": true,
+      "isBestseller": false
+    }
+  ]
+}

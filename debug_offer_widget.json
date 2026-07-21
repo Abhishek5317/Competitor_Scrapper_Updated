@@ -1,0 +1,135 @@
+{
+  "@type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+  "layout": {
+    "rows": 1,
+    "columns": 5,
+    "horizontalScrollEnabled": true,
+    "itemSpacing": 12,
+    "lineSpacing": 10,
+    "widgetPadding": {},
+    "containerStyle": {
+      "containerPadding": {
+        "left": 10,
+        "right": 10,
+        "bottom": 16
+      }
+    }
+  },
+  "id": "offerCollectionWidget_UX4",
+  "gridElements": {
+    "infoWithStyle": {
+      "@type": "type.googleapis.com/swiggy.presentation.food.v2.OfferInfoWithStyle",
+      "offers": [
+        {
+          "info": {
+            "header": "ITEMS AT \u20b989",
+            "offerTag": "DEAL OF DAY",
+            "offerTagColor": "#E46D47",
+            "offerIds": [
+              "3099cd64-1302-4b8c-9856-5eac3e526402"
+            ],
+            "expiryTime": "1970-01-01T00:00:00Z",
+            "description": "ON SELECT ITEMS |",
+            "offerType": "offers",
+            "restId": "53789",
+            "offerLogo": "offers/deal-of-day",
+            "descriptionTextColor": "#7302060C"
+          },
+          "cta": {
+            "type": "OFFER_HALF_CARD"
+          }
+        },
+        {
+          "info": {
+            "header": "10% OFF UPTO \u20b975",
+            "offerTagColor": "#E46D47",
+            "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/2dcd3eef-bcc5-4f48-9900-56e02ebe6564_Visa.png",
+            "offerIds": [
+              "0c89891a-2913-4f63-a3a1-24f0e06be59b"
+            ],
+            "expiryTime": "1970-01-01T00:00:00Z",
+            "couponCode": "USE VISAPLATINUMCC",
+            "description": "ABOVE \u20b9600",
+            "offerType": "offers",
+            "restId": "53789",
+            "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/2dcd3eef-bcc5-4f48-9900-56e02ebe6564_Visa.png",
+            "descriptionTextColor": "#7302060C",
+            "primaryDescription": "USE VISAPLATINUMCC"
+          },
+          "cta": {
+            "type": "OFFER_HALF_CARD"
+          }
+        },
+        {
+          "info": {
+            "header": "10% OFF UPTO \u20b975",
+            "offerTagColor": "#E46D47",
+            "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/cbbae0d0-62ae-4172-818a-6d554bfad663_Visa.png",
+            "offerIds": [
+              "78d89308-6dc6-478a-a502-e6b5686b0ce9"
+            ],
+            "expiryTime": "1970-01-01T00:00:00Z",
+            "couponCode": "USE VISAPLATINUMDC",
+            "description": "ABOVE \u20b9300",
+            "offerType": "offers",
+            "restId": "53789",
+            "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/cbbae0d0-62ae-4172-818a-6d554bfad663_Visa.png",
+            "descriptionTextColor": "#7302060C",
+            "primaryDescription": "USE VISAPLATINUMDC"
+          },
+          "cta": {
+            "type": "OFFER_HALF_CARD"
+          }
+        },
+        {
+          "info": {
+            "header": "FLAT \u20b9150 OFF",
+            "offerTagColor": "#E46D47",
+            "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/6d66acda-f6fb-4363-820c-1457d26ec2a4_Axis.png",
+            "offerIds": [
+              "c4b55db6-3ab4-4359-8f63-2ce74de95ae8"
+            ],
+            "expiryTime": "1970-01-01T00:00:00Z",
+            "couponCode": "USE AXISREWARDS",
+            "description": "ABOVE \u20b9500",
+            "offerType": "offers",
+            "restId": "53789",
+            "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/6d66acda-f6fb-4363-820c-1457d26ec2a4_Axis.png",
+            "descriptionTextColor": "#7302060C",
+            "primaryDescription": "USE AXISREWARDS"
+          },
+          "cta": {
+            "type": "OFFER_HALF_CARD"
+          }
+        },
+        {
+          "info": {
+            "header": "10% OFF UPTO \u20b950",
+            "offerTagColor": "#E46D47",
+            "logoBottom": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/339c60c8-d60f-4e00-aa82-96bcaa0a80c5_Visa.png",
+            "offerIds": [
+              "fe38f2e8-100b-45e1-97bd-80500a954ed0"
+            ],
+            "expiryTime": "1970-01-01T00:00:00Z",
+            "couponCode": "USE VISACLASSICDC",
+            "description": "ABOVE \u20b9300",
+            "offerType": "offers",
+            "restId": "53789",
+            "offerLogo": "MARKETING_BANNERS/IMAGES/OFFERS/2026/5/31/339c60c8-d60f-4e00-aa82-96bcaa0a80c5_Visa.png",
+            "descriptionTextColor": "#7302060C",
+            "primaryDescription": "USE VISACLASSICDC"
+          },
+          "cta": {
+            "type": "OFFER_HALF_CARD"
+          }
+        }
+      ],
+      "habitMilestoneInfo": {
+        "callout": {}
+      },
+      "loyaltyDiscoverPresentationInfo": {
+        "logoCtx": {}
+      }
+    }
+  }
+}

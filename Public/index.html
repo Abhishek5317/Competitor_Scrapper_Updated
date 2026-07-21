@@ -1,0 +1,1688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Price Scout — Domino's Competitor Intel</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:         #0D1B2A;
+      --surface:    #132234;
+      --surface2:   #192D42;
+      --surface3:   #1E3650;
+      --border:     #243C55;
+      --border2:    #2E4D6B;
+
+      --coral:      #FF4757;
+      --coral-dk:   #E03040;
+      --teal:       #00D2D3;
+      --amber:      #FFA502;
+      --violet:     #7C4DFF;
+      --green:      #2ED573;
+      --blue:       #1E90FF;
+
+      --text:       #E8F0F8;
+      --text-2:     #A8BFCF;
+      --text-3:     #5E7A92;
+
+      --cheaper-bg:  rgba(46,213,115,.10);
+      --cheaper-bdr: rgba(46,213,115,.35);
+      --pricier-bg:  rgba(255,71,87,.10);
+      --pricier-bdr: rgba(255,71,87,.35);
+      --equal-bg:    rgba(255,165,2,.10);
+      --equal-bdr:   rgba(255,165,2,.35);
+      --manual-bg:   rgba(30,144,255,.10);
+      --manual-bdr:  rgba(30,144,255,.35);
+
+      --radius:     12px;
+      --radius-lg:  18px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 0 32px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 36px; height: 36px;
+      background: linear-gradient(135deg, var(--coral), #FF7043);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px;
+      flex-shrink: 0;
+    }
+    .brand-text {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: -0.3px;
+    }
+    .brand-text span {
+      color: var(--coral);
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-3);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+    .header-badge {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 5px 14px;
+      font-size: 12px;
+      color: var(--text-3);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+    }
+
+    /* ── MAIN ── */
+    main { max-width: 1160px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    /* ── INPUT PANEL ── */
+    .input-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    /* Tab nav */
+    .tab-nav {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 16px 20px;
+      background: transparent;
+      border: none;
+      color: var(--text-3);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 0.3px;
+      transition: all .2s;
+      border-bottom: 2px solid transparent;
+      margin-bottom: -1px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .tab-btn:hover { color: var(--text); background: var(--surface2); }
+    .tab-btn.active { color: var(--coral); border-bottom-color: var(--coral); background: transparent; }
+
+    .tab-icon {
+      width: 26px; height: 26px;
+      border-radius: 7px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
+    }
+    .tab-btn.active .tab-icon { background: rgba(255,71,87,.15); }
+    .tab-btn:not(.active) .tab-icon { background: var(--surface2); }
+
+    /* Tab panels */
+    .tab-panel { display: none; padding: 24px; }
+    .tab-panel.active { display: block; }
+
+    .panel-label {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-2);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 14px;
+    }
+
+    /* Search / CSV */
+    .input-row {
+      display: flex;
+      gap: 10px;
+    }
+    .input-row input {
+      flex: 1;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      padding: 13px 16px;
+      outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .input-row input::placeholder { color: var(--text-3); }
+    .input-row input:focus {
+      border-color: var(--coral);
+      box-shadow: 0 0 0 3px rgba(255,71,87,.12);
+    }
+    .input-row select {
+      flex: 1;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      padding: 13px 16px;
+      outline: none;
+      cursor: pointer;
+    }
+    .input-row select:focus {
+      border-color: var(--coral);
+      box-shadow: 0 0 0 3px rgba(255,71,87,.12);
+    }
+
+    .divider-or {
+      display: flex; align-items: center; gap: 12px;
+      margin: 18px 0;
+      color: var(--text-3);
+      font-size: 12px;
+      letter-spacing: 0.5px;
+    }
+    .divider-or::before, .divider-or::after {
+      content: ''; flex: 1; height: 1px; background: var(--border);
+    }
+
+    .upload-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .upload-label {
+      flex: 1;
+      padding: 12px 16px;
+      border: 1px dashed var(--border2);
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-size: 14px;
+      color: var(--text-3);
+      transition: border-color .2s, color .2s;
+    }
+    .upload-label:hover { border-color: var(--coral); color: var(--text-2); }
+    #file-name { font-size: 13px; color: var(--teal); }
+    input[type="file"] { display: none; }
+
+    /* BUTTONS */
+    .btn {
+      padding: 13px 22px;
+      border: none;
+      border-radius: var(--radius);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all .15s;
+      white-space: nowrap;
+      letter-spacing: 0.2px;
+    }
+    .btn:active { transform: scale(.97); }
+    .btn-primary {
+      background: var(--coral);
+      color: #fff;
+    }
+    .btn-primary:hover { background: var(--coral-dk); box-shadow: 0 4px 16px rgba(255,71,87,.35); }
+    .btn-secondary {
+      background: var(--surface2);
+      color: var(--text-2);
+      border: 1px solid var(--border2);
+    }
+    .btn-secondary:hover { border-color: var(--teal); color: var(--teal); }
+    .btn-teal {
+      background: var(--teal);
+      color: #0D1B2A;
+    }
+    .btn-teal:hover { opacity: 0.88; box-shadow: 0 4px 16px rgba(0,210,211,.3); }
+
+    /* ── MANUAL ENTRY ── */
+    .manual-entry { }
+
+    .manual-grid-header {
+      display: grid;
+      grid-template-columns: 1fr 160px 36px;
+      gap: 8px;
+      padding: 0 4px;
+      margin-bottom: 8px;
+    }
+    .col-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--text-3);
+    }
+
+    .manual-rows { margin-bottom: 12px; }
+
+    .manual-row {
+      display: grid;
+      grid-template-columns: 1fr 160px 36px;
+      gap: 8px;
+      margin-bottom: 8px;
+      animation: slideIn .15s ease;
+    }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .manual-row input {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      padding: 10px 13px;
+      outline: none;
+      transition: border-color .2s;
+      width: 100%;
+    }
+    .manual-row input::placeholder { color: var(--text-3); }
+    .manual-row input:focus { border-color: var(--coral); }
+
+    .remove-row {
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text-3);
+      cursor: pointer;
+      font-size: 15px;
+      transition: all .15s;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .remove-row:hover { border-color: var(--coral); color: var(--coral); background: rgba(255,71,87,.08); }
+
+    .add-row-btn {
+      width: 100%;
+      background: transparent;
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+      color: var(--text-3);
+      cursor: pointer;
+      font-size: 13px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      padding: 10px 16px;
+      margin-bottom: 16px;
+      transition: all .15s;
+      letter-spacing: 0.2px;
+    }
+    .add-row-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+    .manual-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .manual-hint {
+      font-size: 12px;
+      color: var(--text-3);
+    }
+
+    /* ── STATUS BAR ── */
+    #status-bar {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+      padding: 12px 18px;
+      border-radius: var(--radius);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    #status-bar.visible { display: flex; }
+    .spinner {
+      width: 16px; height: 16px;
+      border: 2px solid var(--border2);
+      border-top-color: var(--coral);
+      border-radius: 50%;
+      animation: spin .7s linear infinite;
+      flex-shrink: 0;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── ERROR ── */
+    #error-box {
+      display: none;
+      background: rgba(255,71,87,.08);
+      border: 1px solid rgba(255,71,87,.3);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      font-size: 14px;
+      color: #FF8A95;
+      margin-bottom: 20px;
+    }
+    #error-box.visible { display: block; }
+
+    /* ── SUMMARY ── */
+    #summary { display: none; margin-bottom: 24px; }
+    #summary.visible { display: block; }
+
+    .summary-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .summary-label {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-3);
+    }
+    #restaurant-link {
+      display: none;
+      font-size: 12px;
+      color: var(--coral);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    #restaurant-link:hover { text-decoration: underline; }
+
+    /* Colourful stat strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+    .stat-cell {
+      padding: 18px 14px;
+      border-right: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .stat-cell:last-child { border-right: none; }
+    .stat-cell::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+    }
+    .stat-cell.sc-total::before  { background: var(--violet); }
+    .stat-cell.sc-matched::before{ background: var(--blue); }
+    .stat-cell.sc-cheap::before  { background: var(--green); }
+    .stat-cell.sc-pricier::before{ background: var(--coral); }
+    .stat-cell.sc-equal::before  { background: var(--amber); }
+    .stat-cell.sc-manual::before { background: var(--teal); }
+
+    .stat-num {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .stat-cell.sc-total  .stat-num { color: var(--violet); }
+    .stat-cell.sc-matched .stat-num { color: var(--blue); }
+    .stat-cell.sc-cheap  .stat-num { color: var(--green); }
+    .stat-cell.sc-pricier .stat-num { color: var(--coral); }
+    .stat-cell.sc-equal  .stat-num { color: var(--amber); }
+    .stat-cell.sc-manual .stat-num { color: var(--teal); }
+
+    .stat-desc {
+      font-size: 11px;
+      color: var(--text-3);
+      font-weight: 500;
+      line-height: 1.4;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── FILTERS ── */
+    #filters {
+      display: none;
+      gap: 6px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    #filters.visible { display: flex; }
+
+    .filter-lbl {
+      font-size: 12px;
+      color: var(--text-3);
+      font-weight: 500;
+      margin-right: 4px;
+      flex-shrink: 0;
+    }
+    .pill {
+      padding: 5px 14px;
+      border-radius: 99px;
+      border: 1px solid var(--border2);
+      background: var(--surface2);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-3);
+      cursor: pointer;
+      transition: all .15s;
+    }
+    .pill:hover { border-color: var(--coral); color: var(--text); }
+    .pill.active { background: var(--coral); color: #fff; border-color: var(--coral); }
+
+    /* ── RESULTS TABLE ── */
+    #results { display: none; }
+    #results.visible { display: block; }
+
+    .table-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .table-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      gap: 12px;
+    }
+    .table-title {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-2);
+    }
+    .table-title strong { color: var(--text); }
+
+    .table-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .table-search-wrap input {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      padding: 8px 13px;
+      outline: none;
+      min-width: 200px;
+      transition: border-color .2s;
+    }
+    .table-search-wrap input::placeholder { color: var(--text-3); }
+    .table-search-wrap input:focus { border-color: var(--coral); }
+
+    .export-btn {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--text-3);
+      cursor: pointer;
+      font-size: 12px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      padding: 7px 14px;
+      transition: all .15s;
+      letter-spacing: 0.3px;
+    }
+    .export-btn:hover { border-color: var(--teal); color: var(--teal); }
+
+    table { width: 100%; border-collapse: collapse; }
+    thead tr { background: var(--surface2); }
+    th {
+      padding: 11px 16px;
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+      color: var(--text-3);
+      font-weight: 600;
+      font-family: 'Space Grotesk', sans-serif;
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      border-bottom: 1px solid var(--border);
+    }
+    th:hover { color: var(--text-2); }
+    th .sort-arrow { opacity: .3; margin-left: 4px; }
+    th.sorted .sort-arrow { opacity: 1; color: var(--coral); }
+
+    tbody tr { border-bottom: 1px solid var(--border); transition: background .12s; }
+    tbody tr:hover { background: var(--surface2); }
+    tbody tr:last-child { border-bottom: none; }
+
+    td {
+      padding: 12px 16px;
+      font-size: 14px;
+      vertical-align: middle;
+    }
+
+    .td-competitor { max-width: 230px; }
+    .td-competitor .name { font-weight: 500; line-height: 1.3; color: var(--text); }
+    .cat-tag {
+      display: inline-block;
+      font-size: 10px;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-top: 4px;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      font-weight: 600;
+      font-family: 'Space Grotesk', sans-serif;
+    }
+    .mania-tag { background: rgba(255,165,2,.15); color: var(--amber); border: 1px solid rgba(255,165,2,.3); }
+    .bestseller-tag { background: rgba(213,61,76,.15); color: #d53d4c; border: 1px solid rgba(213,61,76,.3); margin-left: 4px; }
+
+    .td-dominos { max-width: 220px; font-size: 13px; color: var(--text-2); }
+    .no-match-txt { color: var(--text-3); font-style: italic; }
+
+    .price {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+    }
+    .price-prefix { color: var(--text-3); font-size: 11px; font-weight: 400; }
+    .price-strike { color: var(--text-3); text-decoration: line-through; font-size: 11px; font-weight: 400; margin-right: 4px; }
+    .offer-tag { background: rgba(34,197,94,.15); color: #22c55e; border: 1px solid rgba(34,197,94,.3); }
+    .price-change { display: block; font-size: 10px; margin-top: 2px; font-weight: 600; }
+    .price-change.up { color: #ef4444; }
+    .price-change.down { color: #22c55e; }
+    .price-change.flat { color: var(--text-3); }
+
+    .diff-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      font-family: 'Space Grotesk', sans-serif;
+      letter-spacing: 0.2px;
+    }
+    .diff-badge.cheaper  { background: var(--cheaper-bg);  color: var(--green);  border: 1px solid var(--cheaper-bdr); }
+    .diff-badge.pricier  { background: var(--pricier-bg);  color: var(--coral);  border: 1px solid var(--pricier-bdr); }
+    .diff-badge.equal    { background: var(--equal-bg);    color: var(--amber);  border: 1px solid var(--equal-bdr); }
+    .diff-badge.no-match { background: var(--surface2);    color: var(--text-3); border: 1px solid var(--border); font-weight: 400; }
+
+    .dev-value { font-size: 13px; color: var(--text-3); }
+    .manual-flag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: 6px;
+      background: var(--manual-bg);
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 700;
+      font-family: 'Space Grotesk', sans-serif;
+      border: 1px solid var(--manual-bdr);
+      cursor: help;
+      position: relative;
+    }
+    .manual-flag .tooltip {
+      display: none;
+      position: absolute;
+      bottom: calc(100% + 7px);
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0a1520;
+      border: 1px solid var(--border);
+      color: var(--text-2);
+      font-size: 12px;
+      font-weight: 400;
+      padding: 7px 11px;
+      border-radius: 8px;
+      white-space: nowrap;
+      pointer-events: none;
+      z-index: 10;
+      font-family: 'Inter', sans-serif;
+    }
+    .manual-flag:hover .tooltip { display: block; }
+
+    /* Empty state */
+    .empty-state {
+      text-align: center;
+      padding: 56px 24px;
+      color: var(--text-3);
+    }
+    .empty-state .big { font-size: 44px; margin-bottom: 12px; }
+    .empty-state p { font-size: 14px; }
+
+    /* ── PAGINATION ── */
+    .pagination {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      padding: 14px 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-3);
+    }
+    .page-btn {
+      width: 32px; height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface2);
+      color: var(--text-3);
+      cursor: pointer;
+      font-size: 13px;
+      display: flex; align-items: center; justify-content: center;
+      transition: all .12s;
+    }
+    .page-btn:hover { border-color: var(--coral); color: var(--coral); }
+    .page-btn.active { background: var(--coral); color: #fff; border-color: var(--coral); }
+    .page-btn:disabled { opacity: .3; cursor: default; pointer-events: none; }
+
+    /* ── FOOTER BADGE ── */
+    .corner-deco {
+      position: fixed;
+      bottom: 20px; right: 20px;
+      font-size: 12px;
+      color: var(--text-3);
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 99px;
+      pointer-events: none;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+    }
+
+    @media (max-width: 700px) {
+      header { padding: 0 16px; }
+      main { padding: 20px 14px 60px; }
+      .input-row { flex-direction: column; }
+      .stat-strip { grid-template-columns: repeat(3, 1fr); }
+      .stat-cell { border-bottom: 1px solid var(--border); }
+      th:nth-child(4), td:nth-child(4) { display: none; }
+    }
+    .trend-empty {
+      padding: 32px 16px;
+      text-align: center;
+      color: var(--text-3);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .trend-chart-wrap {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 16px;
+    }
+    .trend-summary {
+      margin-top: 16px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      text-align: center;
+    }
+    .trend-summary .up { color: #ef4444; }
+    .trend-summary .down { color: #22c55e; }
+
+    .deals-heading {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--text-2);
+      margin-bottom: 10px;
+    }
+    .deals-grid {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+    }
+    .deal-card {
+      min-width: 200px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+    }
+    .deal-card.real {
+      background: rgba(34,197,94,.08);
+      border-color: rgba(34,197,94,.3);
+    }
+    .deal-card.bank {
+      background: var(--surface2);
+      opacity: 0.75;
+    }
+    .deal-card .deal-header {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .deal-card .deal-desc {
+      font-size: 12px;
+      color: var(--text-3);
+    }
+    .deal-card .deal-badge {
+      display: inline-block;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+      font-weight: 700;
+      margin-top: 8px;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    .deal-card.real .deal-badge { background: rgba(34,197,94,.2); color: #22c55e; }
+    .deal-card.bank .deal-badge { background: rgba(255,255,255,.08); color: var(--text-3); }
+
+    .cart-check-hint {
+      font-size: 13px;
+      color: var(--text-3);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .pkg-list { margin-top: 20px; display: flex; flex-direction: column; gap: 8px; }
+    .pkg-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 16px;
+    }
+    .pkg-row .pkg-name { font-weight: 600; font-size: 14px; }
+    .pkg-row .pkg-meta { font-size: 12px; color: var(--text-3); margin-top: 2px; }
+    .pkg-row .pkg-charge { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 16px; color: var(--teal); margin-right: 12px; }
+    .pkg-row .pkg-delete { background: none; border: none; color: var(--text-3); cursor: pointer; font-size: 16px; }
+    .pkg-row .pkg-delete:hover { color: #ef4444; }
+    .pkg-empty { color: var(--text-3); font-size: 13px; text-align: center; padding: 20px; }
+
+    .packaging-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      color: var(--text-2);
+      margin-left: 10px;
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">🎯</div>
+      <div>
+        <div class="brand-text">Price<span>Scout</span></div>
+        <div class="brand-sub">Domino's Competitor Intel</div>
+      </div>
+    </div>
+    <div class="header-badge">v2 · Internal Tool</div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ── INPUT PANEL ── -->
+  <div class="input-panel">
+    <div class="tab-nav">
+      <button class="tab-btn active" onclick="switchTab('swiggy', this)">
+        <div class="tab-icon">🔍</div>
+        Swiggy Scrape
+      </button>
+      <button class="tab-btn" onclick="switchTab('csv', this)">
+        <div class="tab-icon">📂</div>
+        CSV Upload
+      </button>
+      <button class="tab-btn" onclick="switchTab('manual', this)">
+        <div class="tab-icon">✏️</div>
+        Manual Entry
+      </button>
+      <button class="tab-btn" onclick="switchTab('trends', this)">
+        <div class="tab-icon">📈</div>
+        Price Trends
+      </button>
+      <button class="tab-btn" onclick="switchTab('packaging', this)">
+        <div class="tab-icon">📦</div>
+        Packaging
+      </button>
+    </div>
+
+    <!-- Swiggy tab -->
+    <div class="tab-panel active" id="panel-swiggy">
+      <div class="panel-label">Search a competitor on Swiggy</div>
+      <div class="input-row">
+        <input type="text" id="search-input" placeholder="e.g. Pizza Hut Gurugram, La Pino'z Delhi…" />
+        <button class="btn btn-primary" onclick="doScrape()">Scout it →</button>
+      </div>
+    </div>
+
+    <!-- CSV tab -->
+    <div class="tab-panel" id="panel-csv">
+      <div class="panel-label">Upload a CSV file</div>
+      <div class="upload-row">
+        <label class="upload-label" for="csv-file">📂 &nbsp;Click to select a CSV (columns: name, price)</label>
+        <input type="file" id="csv-file" accept=".csv" onchange="handleFileSelect()" />
+        <span id="file-name"></span>
+        <button class="btn btn-secondary" onclick="doUploadCSV()">Upload</button>
+      </div>
+    </div>
+
+    <!-- Manual entry tab -->
+    <div class="tab-panel" id="panel-manual">
+      <div class="panel-label">Enter competitor prices manually</div>
+
+      <div class="manual-grid-header">
+        <div class="col-label">Item Name</div>
+        <div class="col-label">Price (₹)</div>
+        <div></div>
+      </div>
+
+      <div class="manual-rows" id="manual-rows">
+        <!-- rows injected by JS -->
+      </div>
+
+      <button class="add-row-btn" onclick="addManualRow()">+ Add another item</button>
+
+      <div class="manual-actions">
+        <span class="manual-hint" id="manual-row-count">0 items entered</span>
+        <button class="btn btn-teal" onclick="doManualCompare()">Compare Prices →</button>
+      </div>
+    </div>
+
+    <!-- Price Trends tab -->
+    <div class="tab-panel" id="panel-trends">
+      <div class="panel-label">Compare price trend vs Domino's over time</div>
+      <div class="input-row">
+        <select id="trend-restaurant-select" onchange="loadTrend()">
+          <option value="">Loading restaurants with history…</option>
+        </select>
+      </div>
+      <div id="trend-empty" class="trend-empty hidden">
+        No price history yet for this restaurant. Search it on the Swiggy Scrape tab a few times over different days to build history.
+      </div>
+      <div id="trend-content" class="hidden">
+        <div class="trend-chart-wrap">
+          <canvas id="trend-chart" height="280"></canvas>
+        </div>
+        <div id="trend-summary" class="trend-summary"></div>
+      </div>
+    </div>
+
+    <!-- Packaging Charges tab (manual, no scraping) -->
+    <div class="tab-panel" id="panel-packaging">
+      <div class="panel-label">Manually record packaging charges you've checked yourself on swiggy.com</div>
+      <p class="cart-check-hint">
+        Add an item to cart on swiggy.com, note the "Restaurant Packaging" line in the bill, and enter it here.
+        Nothing here is scraped or automated — purely a notebook for numbers you've checked by hand.
+      </p>
+      <div class="input-row">
+        <input type="text" id="pkg-restaurant-input" placeholder="Restaurant name, e.g. Oven Story Pizza" />
+        <input type="number" id="pkg-charge-input" placeholder="Charge (₹)" style="max-width: 140px;" />
+        <button class="btn btn-teal" onclick="savePackagingEntry()">Save</button>
+      </div>
+      <div id="pkg-list" class="pkg-list"></div>
+    </div>
+  </div>
+
+  <!-- Status bar -->
+  <div id="status-bar">
+    <div class="spinner"></div>
+    <span id="status-text">Scouting the competition…</span>
+  </div>
+
+  <!-- Error -->
+  <div id="error-box"></div>
+
+  <!-- ── SUMMARY STRIP ── -->
+  <div id="summary">
+    <div class="summary-heading">
+      <div class="summary-label">⚡ Snapshot <span id="dominos-source-badge"></span><span id="packaging-badge"></span></div>
+      <a id="restaurant-link" href="#" target="_blank">↗ Open on Swiggy</a>
+    </div>
+    <div class="stat-strip">
+      <div class="stat-cell sc-total">
+        <div class="stat-num" id="t-scraped">—</div>
+        <div class="stat-desc">Items Scraped</div>
+      </div>
+      <div class="stat-cell sc-matched">
+        <div class="stat-num" id="t-matched">—</div>
+        <div class="stat-desc">Matched</div>
+      </div>
+      <div class="stat-cell sc-cheap">
+        <div class="stat-num" id="t-cheaper">—</div>
+        <div class="stat-desc">We're Cheaper</div>
+      </div>
+      <div class="stat-cell sc-pricier">
+        <div class="stat-num" id="t-pricier">—</div>
+        <div class="stat-desc">We're Pricier</div>
+      </div>
+      <div class="stat-cell sc-equal">
+        <div class="stat-num" id="t-equal">—</div>
+        <div class="stat-desc">Same Price</div>
+      </div>
+      <div class="stat-cell sc-manual">
+        <div class="stat-num" id="t-check">—</div>
+        <div class="stat-desc">Manual Check</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DEALS ── -->
+  <div id="deals-panel" class="hidden">
+    <div class="deals-heading">🎯 Active Deals on Competitor's Page</div>
+    <div id="deals-list" class="deals-grid"></div>
+  </div>
+
+  <!-- ── FILTERS ── -->
+  <div id="filters">
+    <span class="filter-lbl">Filter:</span>
+    <button class="pill active" onclick="setFilter('all', this)">All</button>
+    <button class="pill" onclick="setFilter('we_cheaper', this)">✓ We're Cheaper</button>
+    <button class="pill" onclick="setFilter('we_pricier', this)">↑ We're Pricier</button>
+    <button class="pill" onclick="setFilter('equal', this)">= Same Price</button>
+    <button class="pill" onclick="setFilter('no_match', this)">? No Match</button>
+    <button class="pill" onclick="setFilter('manual', this)">⚑ Check Manually</button>
+    <button class="pill" onclick="setFilter('mania', this)">🌶 Mania Items</button>
+    <button class="pill" onclick="setFilter('bestseller', this)">⭐ Bestsellers</button>
+    <button class="pill" onclick="setFilter('offer', this)">🏷️ On Offer</button>
+  </div>
+
+  <!-- ── RESULTS TABLE ── -->
+  <div id="results">
+    <div class="table-wrap">
+      <div class="table-top">
+        <div class="table-title"><strong id="result-count">—</strong></div>
+        <div class="table-search-wrap">
+          <input type="text" id="table-search" placeholder="Search items…" oninput="applyFilters()" />
+          <button class="export-btn" onclick="exportCSV()">↓ Export CSV</button>
+        </div>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th onclick="sortTable('competitorProduct')">Competitor Item <span class="sort-arrow">↕</span></th>
+            <th onclick="sortTable('competitorPrice')">Their Price <span class="sort-arrow">↕</span></th>
+            <th onclick="sortTable('dominosProduct')">Domino's Match <span class="sort-arrow">↕</span></th>
+            <th onclick="sortTable('dominosPrice')">Our Price <span class="sort-arrow">↕</span></th>
+            <th onclick="sortTable('difference')">Difference <span class="sort-arrow">↕</span></th>
+            <th onclick="sortTable('priceDeviation')">Deviation <span class="sort-arrow">↕</span></th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+      <div class="pagination" id="pagination"></div>
+    </div>
+  </div>
+
+</main>
+
+<div class="corner-deco">🎯 Price Scout v2</div>
+
+<script>
+  let allData = [];
+  let filtered = [];
+  let sortKey = null;
+  let sortDir = 1;
+  let currentFilter = 'all';
+  let currentPage = 1;
+  const PAGE_SIZE = 30;
+  let manualRowCount = 0;
+
+  // ── TABS ──
+  function switchTab(id, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-' + id).classList.add('active');
+  }
+
+  // ── MANUAL ROWS ──
+  function addManualRow(name = '', price = '') {
+    manualRowCount++;
+    const id = 'mrow-' + Date.now();
+    const div = document.createElement('div');
+    div.className = 'manual-row';
+    div.id = id;
+    div.innerHTML = `
+      <input type="text" placeholder="e.g. Peppy Paneer Medium" class="manual-name" oninput="updateManualCount()" value="${name}" />
+      <input type="number" placeholder="e.g. 349" class="manual-price" min="0" oninput="updateManualCount()" value="${price}" />
+      <button class="remove-row" onclick="removeManualRow('${id}')" title="Remove">✕</button>
+    `;
+    document.getElementById('manual-rows').appendChild(div);
+    updateManualCount();
+  }
+
+  function removeManualRow(id) {
+    const el = document.getElementById(id);
+    if (el) { el.remove(); updateManualCount(); }
+  }
+
+  function updateManualCount() {
+    const names = document.querySelectorAll('.manual-name');
+    const filled = [...names].filter(n => n.value.trim()).length;
+    document.getElementById('manual-row-count').textContent =
+      filled + (filled === 1 ? ' item entered' : ' items entered');
+  }
+
+  function getManualData() {
+    const rows = document.querySelectorAll('#manual-rows .manual-row');
+    const items = [];
+    rows.forEach(row => {
+      const name  = row.querySelector('.manual-name').value.trim();
+      const price = parseFloat(row.querySelector('.manual-price').value);
+      if (name) items.push({ name, price: isNaN(price) ? null : price });
+    });
+    return items;
+  }
+
+  // ── ACTIONS ──
+  async function doScrape() {
+    const q = document.getElementById('search-input').value.trim();
+    if (!q) { showError('Enter a restaurant name to scout.'); return; }
+    clearError();
+    showStatus('Scouting the competition… this can take 15–30 s');
+    try {
+      const res = await fetch('/api/scrape', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ query: q }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Scrape failed');
+      renderResults(data);
+    } catch (e) {
+      showError('Scrape error: ' + e.message);
+    } finally {
+      hideStatus();
+    }
+  }
+
+  function handleFileSelect() {
+    const f = document.getElementById('csv-file').files[0];
+    document.getElementById('file-name').textContent = f ? f.name : '';
+  }
+
+  async function doUploadCSV() {
+    const f = document.getElementById('csv-file').files[0];
+    if (!f) { showError('Pick a CSV file first.'); return; }
+    clearError();
+    showStatus('Parsing CSV…');
+    const form = new FormData();
+    form.append('file', f);
+    try {
+      const res = await fetch('/api/upload-csv', { method: 'POST', body: form });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Upload failed');
+      renderResults(data);
+    } catch (e) {
+      showError('CSV error: ' + e.message);
+    } finally {
+      hideStatus();
+    }
+  }
+
+  async function doManualCompare() {
+    const items = getManualData();
+    if (items.length === 0) { showError('Add at least one item with a name.'); return; }
+    clearError();
+    showStatus('Comparing ' + items.length + ' items against Domino\'s menu…');
+    try {
+      const res = await fetch('/api/manual-compare', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ items }),
+      });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Comparison failed');
+      renderResults(data);
+    } catch (e) {
+      showError('Manual compare error: ' + e.message);
+    } finally {
+      hideStatus();
+    }
+  }
+
+  // ── RENDER ──
+  function renderResults(data) {
+    allData = data.comparison || [];
+    const s = data.summary || {};
+    const manualCount = allData.filter(r => r.needsManualCheck).length;
+
+    document.getElementById('t-scraped').textContent  = s.totalScraped ?? allData.length;
+    document.getElementById('t-matched').textContent  = s.totalMatched ?? '—';
+    document.getElementById('t-cheaper').textContent  = s.weCheaper   ?? '—';
+    document.getElementById('t-pricier').textContent  = s.wePricier   ?? '—';
+    document.getElementById('t-equal').textContent    = s.equal       ?? '—';
+    document.getElementById('t-check').textContent    = manualCount;
+
+    const badge = document.getElementById('dominos-source-badge');
+    if (data.dominosSource === 'live') {
+      badge.innerHTML = `<span class="cat-tag offer-tag" title="Domino's prices scraped live today">🟢 Live Domino's (${data.dominosAsOf})</span>`;
+    } else if (data.dominosSource === 'fallback') {
+      badge.innerHTML = `<span class="cat-tag mania-tag" title="Live scrape unavailable, using static dominosPrices.js">🟡 Static fallback catalog</span>`;
+    } else {
+      badge.innerHTML = '';
+    }
+
+    const pkgBadge = document.getElementById('packaging-badge');
+    if (data.packaging) {
+      pkgBadge.innerHTML = `<span class="packaging-badge">📦 Packaging: ₹${data.packaging.charge} <span style="opacity:.6">(checked ${data.packaging.lastChecked})</span></span>`;
+    } else if (data.packaging === null) {
+      pkgBadge.innerHTML = `<span class="packaging-badge" style="cursor:pointer" onclick="switchTab('packaging', document.querySelectorAll('.tab-btn')[4])">📦 Packaging: not recorded — add it</span>`;
+    } else {
+      pkgBadge.innerHTML = '';
+    }
+
+    document.getElementById('summary').classList.add('visible');
+    document.getElementById('filters').classList.add('visible');
+    document.getElementById('results').classList.add('visible');
+
+    const dealsPanel = document.getElementById('deals-panel');
+    const deals = data.deals || [];
+    if (deals.length > 0) {
+      document.getElementById('deals-list').innerHTML = deals.map(d => `
+        <div class="deal-card ${d.isRestaurantSpecific ? 'real' : 'bank'}">
+          <div class="deal-header">${d.header}</div>
+          <div class="deal-desc">${d.description || ''}${d.couponCode ? ` · ${d.couponCode}` : ''}</div>
+          <span class="deal-badge">${d.isRestaurantSpecific ? '🎯 Restaurant Deal' : '💳 Bank/Payment Offer'}</span>
+        </div>
+      `).join('');
+      dealsPanel.classList.remove('hidden');
+    } else {
+      dealsPanel.classList.add('hidden');
+    }
+
+    if (data.restaurant_url) {
+      const a = document.getElementById('restaurant-link');
+      a.href = data.restaurant_url;
+      a.style.display = 'inline';
+    }
+
+    currentFilter = 'all';
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    document.querySelector('.pill').classList.add('active');
+    currentPage = 1;
+    applyFilters();
+  }
+
+  // ── FILTERS ──
+  function setFilter(f, el) {
+    currentFilter = f;
+    currentPage = 1;
+    document.querySelectorAll('.pill').forEach(p => p.classList.remove('active'));
+    el.classList.add('active');
+    applyFilters();
+  }
+
+  function applyFilters() {
+    const q = (document.getElementById('table-search').value || '').toLowerCase();
+    filtered = allData.filter(row => {
+      const sm = !q ||
+        (row.competitorProduct || '').toLowerCase().includes(q) ||
+        (row.dominosProduct    || '').toLowerCase().includes(q);
+
+      let fm = true;
+      if (currentFilter === 'manual')       fm = row.needsManualCheck;
+      else if (currentFilter === 'mania')   fm = (row.competitorProduct || '').toLowerCase().includes('mania');
+      else if (currentFilter === 'bestseller') fm = !!row.competitorBestseller;
+      else if (currentFilter === 'offer')      fm = !!row.competitorHasOffer;
+      else if (currentFilter !== 'all')     fm = row.status === currentFilter;
+
+      return sm && fm;
+    });
+
+    if (sortKey) {
+      filtered.sort((a, b) => {
+        const av = a[sortKey] ?? '';
+        const bv = b[sortKey] ?? '';
+        if (typeof av === 'number' && typeof bv === 'number') return (av - bv) * sortDir;
+        return String(av).localeCompare(String(bv)) * sortDir;
+      });
+    }
+
+    renderTable();
+  }
+
+  // ── SORT ──
+  function sortTable(key) {
+    if (sortKey === key) sortDir *= -1;
+    else { sortKey = key; sortDir = 1; }
+    document.querySelectorAll('th').forEach(th => th.classList.remove('sorted'));
+    [...document.querySelectorAll('th')].find(th => th.onclick?.toString().includes(key))?.classList.add('sorted');
+    currentPage = 1;
+    applyFilters();
+  }
+
+  // ── RENDER TABLE ──
+  function renderTable() {
+    const tbody = document.getElementById('table-body');
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+    if (currentPage > totalPages) currentPage = totalPages;
+
+    const start = (currentPage - 1) * PAGE_SIZE;
+    const page  = filtered.slice(start, start + PAGE_SIZE);
+
+    document.getElementById('result-count').textContent =
+      filtered.length + ' item' + (filtered.length !== 1 ? 's' : '');
+
+    if (page.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="6"><div class="empty-state"><div class="big">🤷</div><p>Nothing matches this filter.</p></div></td></tr>`;
+      document.getElementById('pagination').innerHTML = '';
+      return;
+    }
+
+    tbody.innerHTML = page.map(row => {
+      const isMania = (row.competitorProduct || '').toLowerCase().includes('mania');
+      const maniaTag = isMania ? `<span class="cat-tag mania-tag">🌶 Mania</span>` : '';
+      const bestsellerTag = row.competitorBestseller ? `<span class="cat-tag bestseller-tag">⭐ Bestseller</span>` : '';
+
+      const statusBadge = (() => {
+        if (row.status === 'we_cheaper') return `<span class="diff-badge cheaper">▼ ₹${Math.abs(row.difference)}</span>`;
+        if (row.status === 'we_pricier') return `<span class="diff-badge pricier">▲ ₹${Math.abs(row.difference)}</span>`;
+        if (row.status === 'equal')      return `<span class="diff-badge equal">= Same</span>`;
+        return `<span class="diff-badge no-match">No match</span>`;
+      })();
+
+      const deviationCell = (() => {
+        if (row.priceDeviation == null) return `<span class="dev-value">—</span>`;
+        const pct = row.priceDeviation.toFixed(1) + '%';
+        if (row.needsManualCheck) {
+          return `<span class="manual-flag">⚑ ${pct}<span class="tooltip">Deviation &gt;20% — verify manually</span></span>`;
+        }
+        return `<span class="dev-value">${pct}</span>`;
+      })();
+
+      return `<tr>
+        <td class="td-competitor">
+          <div class="name">${row.competitorProduct || '—'}</div>
+          ${row.competitorHasOffer ? `<span class="cat-tag offer-tag">🏷️ Offer</span>` : ''}${bestsellerTag}${maniaTag}
+        </td>
+        <td>${row.competitorPrice != null
+            ? `<span class="price">${row.competitorHasOffer && row.competitorOriginalPrice != null ? `<span class="price-strike">₹${row.competitorOriginalPrice}</span>` : ''}<span class="price-prefix">₹</span>${row.competitorPrice}</span>${
+                row.competitorPriceChange7d != null
+                  ? `<span class="price-change ${row.competitorPriceChange7d > 0 ? 'up' : row.competitorPriceChange7d < 0 ? 'down' : 'flat'}">${row.competitorPriceChange7d > 0 ? '↑' : row.competitorPriceChange7d < 0 ? '↓' : '–'} ${Math.abs(row.competitorPriceChange7d)}% (7d)</span>`
+                  : ''
+              }`
+            : '—'}</td>
+        <td class="td-dominos">
+          ${row.dominosProduct
+            ? `<span title="${row.dominosProduct}">${truncate(row.dominosProduct, 45)}</span>`
+            : `<span class="no-match-txt">No match found</span>`}
+        </td>
+        <td>${row.dominosPrice != null ? `<span class="price"><span class="price-prefix">₹</span>${row.dominosPrice}</span>` : '—'}</td>
+        <td>${statusBadge}</td>
+        <td>${deviationCell}</td>
+      </tr>`;
+    }).join('');
+
+    renderPagination(totalPages);
+  }
+
+  function truncate(str, n) {
+    return str.length > n ? str.slice(0, n) + '…' : str;
+  }
+
+  // ── PAGINATION ──
+  function renderPagination(totalPages) {
+    const pg = document.getElementById('pagination');
+    if (totalPages <= 1) { pg.innerHTML = ''; return; }
+
+    let html = `<span>${(currentPage - 1) * PAGE_SIZE + 1}–${Math.min(currentPage * PAGE_SIZE, filtered.length)} of ${filtered.length}</span>`;
+    html += `<button class="page-btn" onclick="goPage(${currentPage - 1})" ${currentPage === 1 ? 'disabled' : ''}>‹</button>`;
+    for (let i = 1; i <= totalPages; i++) {
+      if (totalPages > 7 && Math.abs(i - currentPage) > 2 && i !== 1 && i !== totalPages) {
+        if (i === 2 || i === totalPages - 1) html += `<span style="padding:0 4px;color:var(--text-3)">…</span>`;
+        continue;
+      }
+      html += `<button class="page-btn ${i === currentPage ? 'active' : ''}" onclick="goPage(${i})">${i}</button>`;
+    }
+    html += `<button class="page-btn" onclick="goPage(${currentPage + 1})" ${currentPage === totalPages ? 'disabled' : ''}>›</button>`;
+    pg.innerHTML = html;
+  }
+
+  function goPage(p) {
+    currentPage = p;
+    renderTable();
+    document.getElementById('results').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  // ── EXPORT CSV ──
+  function exportCSV() {
+    if (filtered.length === 0) return;
+    const headers = ['Competitor Item', 'Their Price', "Domino's Match", 'Our Price', 'Difference', 'Deviation %', 'Bestseller', 'On Offer', 'Original Price', 'Change 7d %', 'Change 30d %'];
+    const rows = filtered.map(r => [
+      r.competitorProduct || '',
+      r.competitorPrice   ?? '',
+      r.dominosProduct    || '',
+      r.dominosPrice      ?? '',
+      r.difference        ?? '',
+      r.priceDeviation    != null ? r.priceDeviation.toFixed(1) : '',
+      r.competitorBestseller ? 'Yes' : 'No',
+      r.competitorHasOffer ? 'Yes' : 'No',
+      r.competitorOriginalPrice ?? '',
+      r.competitorPriceChange7d ?? '',
+      r.competitorPriceChange30d ?? ''
+    ]);
+    const csv = [headers, ...rows].map(r => r.map(v => `"${String(v).replace(/"/g,'""')}"`).join(',')).join('\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+    a.download = 'pricescout-export.csv';
+    a.click();
+  }
+
+  // ── HELPERS ──
+  function showStatus(msg) {
+    document.getElementById('status-text').textContent = msg;
+    document.getElementById('status-bar').classList.add('visible');
+  }
+  function hideStatus() { document.getElementById('status-bar').classList.remove('visible'); }
+  function showError(msg) {
+    const el = document.getElementById('error-box');
+    el.textContent = '⚠ ' + msg;
+    el.classList.add('visible');
+  }
+  function clearError() { document.getElementById('error-box').classList.remove('visible'); }
+
+  // ── PIZZA DECORATIONS ──
+  (function() {
+    const style = document.createElement('style');
+    style.textContent = `
+      .pz { position: fixed; pointer-events: none; z-index: 1; user-select: none; }
+      @keyframes pzBob { 0%,100%{transform:translateY(0) rotate(var(--r));} 50%{transform:translateY(-14px) rotate(var(--r));} }
+    `;
+    document.head.appendChild(style);
+
+    // GOLDEN-YELLOW pizza slice (top-right, bottom-right in reference)
+    function goldSlice(size) {
+      return `<svg width="${size}" height="${size}" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="gs${size}" cx="50%" cy="85%" r="75%">
+            <stop offset="0%"  stop-color="#f9d94e"/>
+            <stop offset="100%" stop-color="#e8a020"/>
+          </radialGradient>
+        </defs>
+        <!-- crust -->
+        <path d="M50 4 L4 92 Q50 110 96 92 Z" fill="#c97800"/>
+        <!-- cheese -->
+        <path d="M50 4 L10 85 Q50 100 90 85 Z" fill="url(#gs${size})"/>
+        <!-- pepperoni -->
+        <circle cx="40" cy="70" r="7" fill="#c0392b"/>
+        <circle cx="62" cy="65" r="6" fill="#c0392b"/>
+        <circle cx="50" cy="50" r="5" fill="#c0392b"/>
+        <circle cx="38" cy="38" r="4" fill="#c0392b"/>
+        <!-- sheen -->
+        <circle cx="38" cy="68" r="2" fill="#e57373" opacity="0.45"/>
+        <circle cx="60" cy="63" r="1.5" fill="#e57373" opacity="0.45"/>
+        <!-- crust highlight -->
+        <path d="M10 85 Q50 100 90 85" fill="none" stroke="#f0b840" stroke-width="2" opacity="0.5"/>
+      </svg>`;
+    }
+
+    // DARK RED/BROWN pizza slice (center and left in reference)
+    function redSlice(size) {
+      return `<svg width="${size}" height="${size}" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="rs${size}" cx="50%" cy="85%" r="75%">
+            <stop offset="0%"  stop-color="#c0392b"/>
+            <stop offset="100%" stop-color="#7a1f12"/>
+          </radialGradient>
+        </defs>
+        <!-- crust -->
+        <path d="M50 4 L4 92 Q50 110 96 92 Z" fill="#5a1409"/>
+        <!-- sauce/body -->
+        <path d="M50 4 L10 85 Q50 100 90 85 Z" fill="url(#rs${size})"/>
+        <!-- pepperoni / dark spots -->
+        <circle cx="40" cy="70" r="7" fill="#4a0f08" opacity="0.85"/>
+        <circle cx="62" cy="65" r="6" fill="#4a0f08" opacity="0.85"/>
+        <circle cx="50" cy="50" r="5" fill="#4a0f08" opacity="0.85"/>
+        <!-- sheen -->
+        <circle cx="38" cy="68" r="2" fill="#e8a090" opacity="0.3"/>
+        <!-- crust highlight -->
+        <path d="M10 85 Q50 100 90 85" fill="none" stroke="#7a2515" stroke-width="2" opacity="0.5"/>
+      </svg>`;
+    }
+
+    const items = [
+      // TOP-RIGHT: gold slice, tip pointing down-left, peeking from top-right corner
+      { svg: goldSlice, top:'4%',  right:'-10px', size:110, rot: 25,  dur:3.8, delay:0.0 },
+      // CENTER (slightly right of middle, below search bar): gold slice, smaller, tilted
+      { svg: goldSlice, top:'24%', left:'62%',    size: 75, rot: 55,  dur:4.2, delay:0.6 },
+      // LEFT-MIDDLE: gold slice peeking from left edge
+      { svg: goldSlice, top:'40%', left:'-15px',  size:100, rot:-30, dur:4.0, delay:0.3 },
+      // BOTTOM-RIGHT: gold slice peeking from bottom-right corner
+      { svg: goldSlice, top:'52%', right:'-5px',  size:105, rot:-15, dur:3.6, delay:0.9 },
+    ];
+
+    items.forEach(s => {
+      const wrap = document.createElement('div');
+      wrap.className = 'pz';
+      wrap.style.cssText = `
+        top:   ${s.top   || 'auto'};
+        left:  ${s.left  || 'auto'};
+        right: ${s.right || 'auto'};
+        --r: ${s.rot}deg;
+        animation: pzBob ${s.dur}s ease-in-out ${s.delay}s infinite;
+      `;
+      wrap.innerHTML = s.svg(s.size);
+      document.body.appendChild(wrap);
+    });
+  })();
+
+  // ── PRICE TRENDS ──
+  let trendChart = null;
+
+  // ── PACKAGING CHARGES (manual notebook, no scraping) ──
+  async function loadPackagingList() {
+    const listEl = document.getElementById('pkg-list');
+    try {
+      const res = await fetch('/api/packaging-charges');
+      const data = await res.json();
+      const entries = data.entries || [];
+      if (entries.length === 0) {
+        listEl.innerHTML = '<div class="pkg-empty">No entries yet — add one above after checking a restaurant\'s bill yourself.</div>';
+        return;
+      }
+      listEl.innerHTML = entries.map(e => `
+        <div class="pkg-row">
+          <div>
+            <div class="pkg-name">${e.restaurant}</div>
+            <div class="pkg-meta">Checked ${e.lastChecked}</div>
+          </div>
+          <div style="display:flex; align-items:center;">
+            <span class="pkg-charge">₹${e.charge}</span>
+            <button class="pkg-delete" onclick="deletePackagingEntry('${slugifyClient(e.restaurant)}')" title="Delete">✕</button>
+          </div>
+        </div>
+      `).join('');
+    } catch (err) {
+      listEl.innerHTML = '<div class="pkg-empty">Could not load saved entries.</div>';
+    }
+  }
+
+  function slugifyClient(name) {
+    return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+
+  async function savePackagingEntry() {
+    const restaurant = document.getElementById('pkg-restaurant-input').value.trim();
+    const charge = document.getElementById('pkg-charge-input').value;
+    if (!restaurant || !charge) { alert('Enter both a restaurant name and a charge.'); return; }
+
+    try {
+      await fetch('/api/packaging-charges', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ restaurant, charge }),
+      });
+      document.getElementById('pkg-restaurant-input').value = '';
+      document.getElementById('pkg-charge-input').value = '';
+      loadPackagingList();
+    } catch (err) {
+      alert('Could not save: ' + err.message);
+    }
+  }
+
+  async function deletePackagingEntry(slug) {
+    try {
+      await fetch('/api/packaging-charges/' + encodeURIComponent(slug), { method: 'DELETE' });
+      loadPackagingList();
+    } catch (err) {
+      alert('Could not delete: ' + err.message);
+    }
+  }
+
+  async function loadTrendRestaurantList() {
+    const select = document.getElementById('trend-restaurant-select');
+    try {
+      const res = await fetch('/api/history/restaurants');
+      const data = await res.json();
+      const restaurants = data.restaurants || [];
+      if (restaurants.length === 0) {
+        select.innerHTML = '<option value="">No history yet — search a restaurant first</option>';
+        return;
+      }
+      select.innerHTML = restaurants
+        .map(r => `<option value="${r.slug}">${r.restaurant} (${r.snapshotCount} snapshot${r.snapshotCount === 1 ? '' : 's'})</option>`)
+        .join('');
+      loadTrend();
+    } catch (err) {
+      select.innerHTML = '<option value="">Could not load history</option>';
+    }
+  }
+
+  async function loadTrend() {
+    const slug = document.getElementById('trend-restaurant-select').value;
+    const emptyEl = document.getElementById('trend-empty');
+    const contentEl = document.getElementById('trend-content');
+    if (!slug) { emptyEl.classList.remove('hidden'); contentEl.classList.add('hidden'); return; }
+
+    try {
+      const res = await fetch('/api/history/trends?restaurant=' + encodeURIComponent(slug));
+      const data = await res.json();
+      const trend = data.trend || [];
+
+      if (trend.length === 0 || !data.summary) {
+        emptyEl.classList.remove('hidden');
+        contentEl.classList.add('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      contentEl.classList.remove('hidden');
+
+      const labels = trend.map(t => t.date);
+      const competitorSeries = trend.map(t => t.avgCompetitorPrice);
+      const dominosSeries = trend.map(t => t.avgDominosPrice);
+
+      const ctx = document.getElementById('trend-chart').getContext('2d');
+      if (trendChart) trendChart.destroy();
+      trendChart = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Competitor avg price (matched items)',
+              data: competitorSeries,
+              borderColor: '#ff4d6d',
+              backgroundColor: 'rgba(255,77,109,.1)',
+              tension: 0.3,
+              fill: true,
+            },
+            {
+              label: "Domino's avg price (same items)",
+              data: dominosSeries,
+              borderColor: '#3fc7eb',
+              backgroundColor: 'rgba(63,199,235,.1)',
+              tension: 0.3,
+              fill: true,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: { legend: { labels: { color: '#cfe3f5' } } },
+          scales: {
+            x: { ticks: { color: '#9bb3cc' }, grid: { color: 'rgba(255,255,255,.05)' } },
+            y: { ticks: { color: '#9bb3cc' }, grid: { color: 'rgba(255,255,255,.05)' } },
+          },
+        },
+      });
+
+      const pct = data.summary.avgDeviationPercent;
+      const dirClass = pct > 0 ? 'up' : pct < 0 ? 'down' : '';
+      const dirWord = pct > 0 ? 'higher' : pct < 0 ? 'lower' : 'the same as';
+      document.getElementById('trend-summary').innerHTML =
+        `Competitor is currently <span class="${dirClass}">${Math.abs(pct)}% ${dirWord}</span> than Domino's, based on matched items as of ${data.summary.asOfDate}.`;
+    } catch (err) {
+      emptyEl.classList.remove('hidden');
+      contentEl.classList.add('hidden');
+    }
+  }
+
+  // ── INIT ──
+  // Pre-populate 3 manual rows
+  addManualRow(); addManualRow(); addManualRow();
+  loadTrendRestaurantList();
+  loadPackagingList();
+
+  document.getElementById('search-input').addEventListener('keydown', e => {
+    if (e.key === 'Enter') doScrape();
+  });
+</script>
+
+</body>
+</html>

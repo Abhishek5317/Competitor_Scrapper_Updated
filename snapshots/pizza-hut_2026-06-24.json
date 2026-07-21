@@ -1,0 +1,650 @@
+{
+  "restaurant": "Pizza Hut",
+  "date": "2026-06-24T10:42:40.536Z",
+  "products": [
+    {
+      "name": "Margherita",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Veggie Feast",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Paneer",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Country Feast",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Supreme",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Murg Malai Chicken",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Supreme",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Triple Chicken Feast",
+      "price": 439,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Create Your Flavour Fun Combo - Box Of 2 - Veg Pizza",
+      "price": 210,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Create Your Flavour Fun Combo - Box Of 2 - Non Veg Pizza",
+      "price": 318,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Onion Capsicum",
+      "price": 115,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Cheesy Spicy Delight",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chilli Paneer Sizzle",
+      "price": 205,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Chicken Pepperoni & Onion",
+      "price": 89,
+      "originalPrice": 159,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Herbed Chicken & Capsicum",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sprinkled Fries - New",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spicy Baked Chicken Wings 4pc",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Brow-wow-nie",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Volcano",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Margherita Ultimate Cheese Pizza",
+      "price": 228,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Tandoori Paneer Ultimate Cheese Pizza",
+      "price": 448,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Supreme Ultimate Cheese Pizza",
+      "price": 448,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage Ultimate Cheese Pizza",
+      "price": 298,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Ultimate Cheese Pizza",
+      "price": 498,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Triple Chicken Feast Ultimate Cheese Pizza",
+      "price": 518,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Pocket 2Pcs",
+      "price": 129,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Indi Cheesy Pocket 2Pcs",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Margherita",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Schezwan Margherita",
+      "price": 185,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mexican Fiesta",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Bold BBQ Veggies",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Ultimate Tandoori Veggie",
+      "price": 425,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mazedar Makhni Paneer",
+      "price": 425,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn & Cheese",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spiced Paneer",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sausage & Sweet Corn.",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dhabe Da Keema",
+      "price": 339,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sizzling Schezwan Chicken",
+      "price": 339,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Nawabi Murg Makhni",
+      "price": 439,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni",
+      "price": 419,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Supreme",
+      "price": 439,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Create Your Flavour Fun Combo - Box Of 4 - Veg",
+      "price": 425,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Create Your Flavour Fun Combo - Box Of 4 - Non Veg",
+      "price": 545,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Corn",
+      "price": 105,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Spicy Sweet Corn, Onion, Green Chilli",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "price": 165,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Exotica Veggie Garlic Bread",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Bread Stix",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Loaded Bread Stix",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Garlic Bread Spicy Supreme",
+      "price": 179,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Jalapeno Pepper Dip",
+      "price": 30,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Mayonnaise Dip",
+      "price": 30,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheezy Sprinkled Fries",
+      "price": 129,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Baked Chicken Wings 6pc",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Baked Chicken Wings 4pc",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spicy Baked Chicken Wings 6pc",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tomato Ketchup",
+      "price": 0.95,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Loaded Veggie BBQ.",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Cheese Veg.",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Loaded Chicken BBQ.",
+      "price": 249,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheezy Cheese Chicken.",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Italian Red Sauce Pasta Veg",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Creamy Tomato Mix Sauce Veg",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic White Sauce Pasta Veg",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Italian Red Sauce Pasta Non Veg",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Creamy Tomato Mix Sauce Non Veg",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic White Sauce Pasta Non Veg",
+      "price": 309,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Masala Guava",
+      "price": 129,
+      "originalPrice": 259,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepsi Glass",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mirinda Glass",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "7Up Glass",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pepsi 475ml",
+      "price": 57,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Pepsi Zero Sugar 300ml",
+      "price": 57,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Water Bottle 1000ml",
+      "price": 42.86,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Ultimate Cheese Veg Pizza - Combo 2 (PER)",
+      "price": 549,
+      "originalPrice": 896,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Ultimate Cheese Non Veg Pizza - Combo 1 (PER)",
+      "price": 549,
+      "originalPrice": 796,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "1 Chicken Pepperoni PER Pizza +1 Nawabi Murgh Makhni PER",
+      "price": 429,
+      "originalPrice": 858,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "1 Mazedar Makhni Paneer PER Pizza + 1 Veggie Supreme PER",
+      "price": 399,
+      "originalPrice": 794,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "1 Nawabi Murg Makhni PER Pizza +1 Chicken Tikka Supreme PER",
+      "price": 429,
+      "originalPrice": 878,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "1 Ultimate Tandoori Veggie PER Pizza + 1 Mazedar Makhni Paneer PER",
+      "price": 419,
+      "originalPrice": 850,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Pizza Party Pack for 4 (Non Veg)",
+      "price": 1049,
+      "originalPrice": 2068,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Pizza Party Pack for 4 (Veg)",
+      "price": 899,
+      "originalPrice": 1934,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Fiery Schezwan Veggie Flatzz Pizza",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Makhni Masala Flatzz Pizza",
+      "price": 389,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Smokey BBQ Veggie Flatzz Pizza",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Overloaded Veggies Flatzz Pizza",
+      "price": 389,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Keema Masala Flatzz Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Ultimate Flatzz Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Chicken Flatzz Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    }
+  ]
+}

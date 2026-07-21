@@ -1,0 +1,1308 @@
+{
+  "restaurant": "Oven Story Pizza",
+  "date": "2026-07-06T06:52:40.601Z",
+  "products": [
+    {
+      "name": "Makhani Paneer Tikka Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Chicken Tikka Pizza",
+      "price": 309,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Veggie Farmhouse Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Garden Fresh Veggie Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Margherita Pizza",
+      "price": 239,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Paneer Tikka Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Makhani Chicken Tikka Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Cheesy Garlic Bread",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Paneer Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Chicken Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Medium Party Starter of 4",
+      "price": 1499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Medium Party Feast of 6",
+      "price": 2299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Thin Crust Party Starter of 4",
+      "price": 1499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Thin Crust Party Feast of 6",
+      "price": 2299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "2 Medium Veg Pizza",
+      "price": 649,
+      "originalPrice": 999,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "2 Medium Non Veg Pizza",
+      "price": 649,
+      "originalPrice": 999,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "1 Medium Veg & 1 Non Veg Pizza",
+      "price": 649,
+      "originalPrice": 999,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "3 Medium Veg Pizza",
+      "price": 799,
+      "originalPrice": 1399,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "3 Medium Non-Veg pizza",
+      "price": 799,
+      "originalPrice": 1399,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "3 Veg or Non-Veg Medium Pizza",
+      "price": 799,
+      "originalPrice": 1399,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake + Lemon Soda",
+      "price": 109,
+      "originalPrice": 179,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Lasagne+Starter (Veg)",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pasta+Starter (Veg)",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Lasagne+Starter (Non-Veg)",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pasta+Starter (Non-Veg)",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer & onion Pizza Meal",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn & Capsicum Pizza Meal",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Onion Pizza Meal",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Pizza Meal",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage Pizza Meal",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pack Of 4 Veg Cheesy Pizza Mania.",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pack Of 4 Non-Veg Cheesy Pizza Mania.",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "1+1 Veg Cheesy Pizza Mania",
+      "price": 239,
+      "originalPrice": 299,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "1+1 Non-Veg Cheesy Pizza Mania",
+      "price": 239,
+      "originalPrice": 299,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "1 Veg & 1 Non-Veg Cheesy Pizza",
+      "price": 239,
+      "originalPrice": 299,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Onion Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Capsicum Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tomato Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn & Capsicum Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Tikka & Onion Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka & Onion Pizza Mania",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Sausage & Capsicum Pizza Mania",
+      "price": 159,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Thin Crust Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Margherita Thin Crust Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garden Fresh Veggie Thin Crust Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Farmhouse Thin Crust Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Magic Mushroom Thin Crust Pizza",
+      "price": 449,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Golden Delight Thin Crust Pizza",
+      "price": 449,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Paneer Tikka Thin Crust Pizza",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Paneer Thin Crust Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragonfire Paneer Thin Crust Pizza",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Overload Thin Crust Pizza",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Smoked Chicken Sausage Thin Crust Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Thin Crust Pizza",
+      "price": 469,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Chicken Thin Crust Pizza",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Chicken Tikka Thin Crust Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Golden Chicken Delight Thin Crust Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Roasted Chicken Thin Crust Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Chicken Feast Thin Crust Pizza",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragonfire Chicken Thin Crust Pizza",
+      "price": 549,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Chicken Thin Crust Pizza",
+      "price": 549,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Maximus Thin Crust Pizza",
+      "price": 599,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margherita Pizza",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Corn and Cheese Pizza",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn Veggie Delight Pizza",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tomato and Capsicum Pizza",
+      "price": 229,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veggie Farmhouse Pizza",
+      "price": 239,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garden Fresh Veggie Pizza",
+      "price": 239,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Dragon fire Margherita Pizza",
+      "price": 239,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mushroom Pizza",
+      "price": 249,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Golden Delight Pizza",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Margherita Pizza",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Paneer Tikka Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Smoked Chicken Sausage Pizza",
+      "price": 239,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Pizza",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Grilled BBQ Chicken Pizza",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Kheema and Sausage Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Bbq Chicken Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Chicken & Jalapeno Pizza",
+      "price": 269,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Golden Chicken Delight Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Chicken & Kheema Pizza",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Butter Chicken Pizza",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Overloaded Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Veggie Farmhouse Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Death By Cheese Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragon Fire Veggie Farmhouse Pizza",
+      "price": 289,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Paneer Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Shawarma Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragon fire Paneer Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Roasted Chicken Pizza",
+      "price": 279,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Overloaded Chicken Pepperoni Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Chicken Feast Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mushroom Chicken Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Shawarma Pizza",
+      "price": 299,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Chicken Pizza",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragon fire Chicken Pizza",
+      "price": 319,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Maximus Pizza",
+      "price": 299,
+      "originalPrice": 349,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Dragonfire Margherita Medium Pizza",
+      "price": 489,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Garden Fresh Veggie Medium Pizza",
+      "price": 569,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Corn Veggie Delight Medium Pizza",
+      "price": 489,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Tandoori Paneer Tikka Medium Pizza",
+      "price": 589,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Dragonfire Paneer Medium Pizza",
+      "price": 659,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Chicken Tikka Medium Pizza",
+      "price": 589,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Chicken Pepperoni Medium Pizza",
+      "price": 589,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese BBQ Chicken Medium Pizza",
+      "price": 609,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Double Chicken feast Medium Pizza",
+      "price": 639,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Chicken Maximus Medium Pizza",
+      "price": 689,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Plain Herbed Garlic Bread",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Garlic Bread..",
+      "price": 109,
+      "originalPrice": 139,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Korean Cheesy Garlic Bread",
+      "price": 109,
+      "originalPrice": 149,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Kheema Garlic Bread",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Garlic Bread",
+      "price": 139,
+      "originalPrice": 169,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Garlic Bread",
+      "price": 189,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Korean Chicken Tikka Garlic Bread",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Baked Margherita Pizza Wrap (Non-Spicy)",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Baked Pizza Wrap (Veg)",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Baked Paneer Tikka Pizza Wrap",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Baked Chicken Pepperoni Pizza Wrap",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Baked Chicken Meatball Pizza Wrap",
+      "price": 249,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Baked Chicken Tikka Pizza Wrap",
+      "price": 259,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Amritsari Paneer Tikka Lasagne",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn & Pepper Lasagne",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Butter Chicken Lasagna",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Kheema Lasagne",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Meatburst Mac N Cheese Pasta",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mac N Cheese Paneer Tikka Pasta",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mughlai Masti Mac N Cheese Pasta (Newly Launched)",
+      "price": 349,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Punjabi Butter Chicken Mac N Cheese Pasta",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Tikka Parcel",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Parcel",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Parcel",
+      "price": 99,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pizza Puff (Pack of 2)",
+      "price": 89,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Potato Wedges (Medium)",
+      "price": 129,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "French Fries (Medium)",
+      "price": 129,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Potato Chilli Shots with Mayo Dip",
+      "price": 129,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Chicken Meatballs",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Grilled Chicken Nuggets with Mayo Dip",
+      "price": 249,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tenders",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Popcorn Starter With Chipotle Cheese (60gm)",
+      "price": 125,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragon Fire Dip",
+      "price": 40,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheesy Dip",
+      "price": 40,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake + Coke (475 ml) ",
+      "price": 169,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake + Lemon Soda (Save 10%)",
+      "price": 139,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Masala Lemonade (200 mL)",
+      "price": 69,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Lemon Soda",
+      "price": 59,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Heart-shaped Choco Lava Cake.",
+      "price": 149,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Lava Cake",
+      "price": 109,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tiramisu Cheesecake",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Truffle Pastry.",
+      "price": 139,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "New York Cheesecake",
+      "price": 199,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Blueberry Cheesecake",
+      "price": 219,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Death by Chocolate Cake Jar",
+      "price": 159,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Walnut Brownie",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Chip Brownie",
+      "price": 119,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Mud Jar",
+      "price": 159,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Margherita Medium Pizza",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Garden Fresh Veggie Medium Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Veggie Farmhouse Medium Pizza",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Paneer Tikka Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Corn Veggie Delight Medium Pizza",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Onion & Capsicum Medium Pizza",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragonfire Margherita Medium Pizza",
+      "price": 369,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Garden Fresh Veggie Medium Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Cheese Margherita Medium Pizza",
+      "price": 399,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mushroom Medium Pizza",
+      "price": 449,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Golden Delight Medium Pizza",
+      "price": 449,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Death By Cheese Medium Pizza",
+      "price": 449,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tandoori Paneer Tikka Medium Pizza",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Paneer Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Overloaded Pizza.",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Makhani Chicken Tikka Medium Pizza",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Smoked Chicken Sausage Pizza .",
+      "price": 429,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Pepperoni Pizza.",
+      "price": 469,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Bbq Chicken Pizza.",
+      "price": 479,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Roasted Chicken Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mushroom Chicken Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Golden Chicken Delight Medium Pizza",
+      "price": 499,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Chicken Feast Pizza .",
+      "price": 529,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Dragonfire Chicken Medium Pizza",
+      "price": 549,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Chicken Pepperoni Medium Cheese Burst Pizza",
+      "price": 639,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Korean Chicken Medium Pizza",
+      "price": 549,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    }
+  ]
+}

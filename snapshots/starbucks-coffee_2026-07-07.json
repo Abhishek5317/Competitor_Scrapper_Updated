@@ -1,0 +1,1385 @@
+{
+  "restaurant": "Starbucks Coffee",
+  "date": "2026-07-07T07:34:05.705Z",
+  "products": [
+    {
+      "name": "Black Palm Jaggery Latte",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tiramisu Cold Brew",
+      "price": 465,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tiramisu Frappuccino",
+      "price": 560,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Berry Cocoa Crunch Parfait",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Smoked Chicken Protein Wrap",
+      "price": 380,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Green veggie protein wrap",
+      "price": 375,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Belgium Chocolate Latte",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Belgium Chocolate Latte",
+      "price": 435,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Belgium Chocolate Frappuccino",
+      "price": 495,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Belgium Chocolate Crème Frappuccino",
+      "price": 495,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Alphonso Mango Frappuccino",
+      "price": 495,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Alphonso Mango Cold Brew",
+      "price": 365,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Mango Matcha",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Iced Shaken Espresso with Vanilla Protein Foam",
+      "price": 400,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Hazelnut Oat Iced Shaken Espresso",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Brown Sugar Cinnamon Iced Shaken Espresso",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Valencia Orange Peach Refresher",
+      "price": 235,
+      "originalPrice": 295,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Lychee Raspberry Refresher",
+      "price": 235,
+      "originalPrice": 295,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Mango Dragonfruit Refresher",
+      "price": 235,
+      "originalPrice": 295,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Strawberry Acai Refresher",
+      "price": 235,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cold Brew Black",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Vanilla Sweet Cream Cold Brew",
+      "price": 345,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Vietnamese Cold Brew",
+      "price": 365,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Cold Brew with Ginger Ale",
+      "price": 365,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tamrind Shikanji Cold brew",
+      "price": 365,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Zesty Orange Cold Brew",
+      "price": 365,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Match Day Brownie",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Lemon Creme Gateaux ",
+      "price": 275,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Vanilla Custard Muffin",
+      "price": 260,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Classic Korean Bun",
+      "price": 345,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Macaroni Bunny Chow",
+      "price": 310,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Strawberry Burst Bites",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mango Sando",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mango Swiss Roll",
+      "price": 195,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Mango Passion Fruit Cheesecake",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Green Mango Chicken Wrap",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Green Mango Veggie Wrap",
+      "price": 325,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Iced Vanilla Latte with Vanilla Protein Foam",
+      "price": 440,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Brew with Chocolate Protein Foam",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Caramel Frappuccino with Banana Foam",
+      "price": 340,
+      "originalPrice": 425,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Javachip Frappuccino with Chocolate Protien Foam",
+      "price": 325,
+      "originalPrice": 420,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Coffee with Chocolate Protein Foam",
+      "price": 295,
+      "originalPrice": 380,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Coffee with Vanilla Protein Foam",
+      "price": 295,
+      "originalPrice": 380,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Breadless Cottage Cheese Sandwich",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Soya Protie Toastie",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Ragi Flat Bread",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pesto Veggie Ragi Flatbread",
+      "price": 280,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Iced Caramel Latte Unsweetneed",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Short Double Blonde Vanilla Cappuccino Unsweetened",
+      "price": 420,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Short Hazelnut Flat White Unsweetened",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Caramel Frappuccino with Banana Foam with Tofu Spinach Croissant Sandwich",
+      "price": 785,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Brew with Chocolate Protein Foam with Soya Proti Toastie",
+      "price": 725,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Brew with Chocolate Protein Foam with Chicken Ragi Flat Bread",
+      "price": 685,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Iced Vanilla Latte with Vanilla Protein Foam with Pesto Veggie Ragi Flatbread",
+      "price": 720,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Best Seller Bundle",
+      "price": 520,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Picco Delights",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pure Veg Bliss",
+      "price": 505,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cappuccino.",
+      "price": 265,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Cocoa Cappuccino",
+      "price": 360,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Velvet Vanilla Latte",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Blonde Almond Latte",
+      "price": 295,
+      "originalPrice": 380,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Honey Almond Flat White",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Honey Oat Flat White",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Latte",
+      "price": 205,
+      "originalPrice": 265,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Caffe Americano.",
+      "price": 220,
+      "originalPrice": 280,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Flat White",
+      "price": 325,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Hazelnut Caffe Latte",
+      "price": 275,
+      "originalPrice": 355,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Vanilla Caffe Latte",
+      "price": 275,
+      "originalPrice": 355,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "White Chocolate Mocha",
+      "price": 310,
+      "originalPrice": 355,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Caffe Mocha",
+      "price": 300,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Caramel Macchiato",
+      "price": 370,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Filter Coffee",
+      "price": 205,
+      "originalPrice": 265,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Masala Chai",
+      "price": 205,
+      "originalPrice": 265,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Green Tea Latte",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chai Tea Latte",
+      "price": 275,
+      "originalPrice": 315,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Signature Hot Chocolate",
+      "price": 240,
+      "originalPrice": 285,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Coffee Frappuccino",
+      "price": 270,
+      "originalPrice": 345,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Mocha  Frappuccino",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Java Chip Frappuccino.",
+      "price": 285,
+      "originalPrice": 370,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Vanilla Cream Frappuccino",
+      "price": 310,
+      "originalPrice": 385,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Espresso Frappuccino",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Caramel Frappuccino",
+      "price": 300,
+      "originalPrice": 375,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Strawberries & Crème Frappuccino",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "White Mocha Frappuccino",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Caramel Java Chip Frappuccino",
+      "price": 435,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Double Chocolate Chip Frappuccino",
+      "price": 325,
+      "originalPrice": 425,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Green Tea Cream Frappuccino",
+      "price": 420,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Signature Chocolate",
+      "price": 300,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Shaken Hibiscus & Passion Lemonade",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cold coffee",
+      "price": 255,
+      "originalPrice": 330,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": " Chocolate Milkshake",
+      "price": 310,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Strawberry Milkshake",
+      "price": 310,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Vanilla Milkshake",
+      "price": 310,
+      "originalPrice": 350,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Caffè Americano",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Iced Caffè Latte",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Iced Caramel Macchiato",
+      "price": 405,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Mocha",
+      "price": 325,
+      "originalPrice": 385,
+      "hasOffer": true,
+      "isBestseller": true
+    },
+    {
+      "name": "Iced Cappuccino",
+      "price": 255,
+      "originalPrice": 330,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced White Mocha",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Vanilla Latte",
+      "price": 307,
+      "originalPrice": 390,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Hazelnut Latte",
+      "price": 307,
+      "originalPrice": 390,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Butter Croissant with Butter",
+      "price": 285,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Veg Butter Croissant with Add on Preserve",
+      "price": 320,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Egg White & Chicken in Multigrain Croissant",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chocolate Croissant",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Spinach & Corn Sandwich",
+      "price": 275,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Basil Tomato & Mozzarella Cheese Sandwich",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Sandwich ",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tofu Spinach Croissant Sandwich",
+      "price": 360,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Avocado Salsa Sandwich",
+      "price": 450,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Smoked Chicken Salami Sandwich",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Brocolli & Mushroom Pesto Focaccia",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Basil Pesto Chicken Focaccia ",
+      "price": 395,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Paneer Tikka Sandwich",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cheese Peri Peri Pop Fries",
+      "price": 195,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": true
+    },
+    {
+      "name": "Masala Crispers",
+      "price": 205,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chilli Cheese Toast",
+      "price": 360,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Pav Bhaji Pull Apart",
+      "price": 310,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margharita Flatbread",
+      "price": 240,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cream Cheese Bagel",
+      "price": 375,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Reverse Vada Pav",
+      "price": 195,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chicken Tikka Flatbread",
+      "price": 250,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Lemon Loaf Cake",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Blueberry Muffin",
+      "price": 325,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Choco Kunafa Pastry",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Banana Chocolate Loaf Cake",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chocolate Silk Pastry",
+      "price": 370,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Cold Brew Tiramisu",
+      "price": 425,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Fudgy brownie pie",
+      "price": 335,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Chocolate Truffle Pastry",
+      "price": 405,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Almond Butterscotch Cookie",
+      "price": 305,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Bhuna Chicken Puff",
+      "price": 210,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Masala Potato Puff",
+      "price": 190,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "BBQ Chicken Wrap",
+      "price": 370,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Starbucks Kati Kati Blend Whole Bean 250g ",
+      "price": 1952.38,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "India Estates Blend 150 G  ",
+      "price": 471.43,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Italian Roast 150 G",
+      "price": 619.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Kenya 150 G",
+      "price": 619.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Sumatra 150 G ",
+      "price": 619.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Karadibetta Estate 150 G",
+      "price": 471.43,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Margolly Estate 150 G",
+      "price": 471.43,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Nullore Estate 150 G",
+      "price": 471.43,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Via Columbia Ready Brew",
+      "price": 504.76,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Columbia Narino Whole Bean 250g",
+      "price": 1952.38,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Via Italian Ready Brew",
+      "price": 504.76,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Almond Biscotti - 50g",
+      "price": 171.43,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Roasted & Salted Almond 50 gms",
+      "price": 176.19,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Roasted & Salted Cashew 50 gms",
+      "price": 176.19,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Himalayan Still Water",
+      "price": 119.05,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Himalayan sparkling Water",
+      "price": 133.33,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Mango Dragonfruit Refresher with Chicken Tikka Sandwich",
+      "price": 488,
+      "originalPrice": 610,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Coffee with Tofu & Spinach Croissant Sandwich",
+      "price": 492,
+      "originalPrice": 615,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Valencia Orange Peach Refresher with Paneer Tikka Sandwich",
+      "price": 460,
+      "originalPrice": 575,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Java Chip Frapuccino with Paneer Tikka Sandwich",
+      "price": 464,
+      "originalPrice": 580,
+      "hasOffer": true,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Coffee Frappuccino",
+      "price": 345,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Java Chip Frappuccino",
+      "price": 370,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Espresso Frappuccino",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Caramel Frappuccino",
+      "price": 375,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Strawberry & Creme Frappuccino",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Mocha Frappuccino",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Caramel Java Chip Frappuccino",
+      "price": 435,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Double Chocolate Chip Frappuccino",
+      "price": 425,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Coffee",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Chocolate Milkshake",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold Brew Black",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Vanilla Sweet Cream Cold Brew",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Vietnamese Cold Brew",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Tall Americano",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Tall Latte",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Tall Hibiscus & Passion Lemonade",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Iced Tall Caramel Macchiato",
+      "price": 405,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Short Filter Coffee",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Short Masala Chai",
+      "price": 295,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cappuccino",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Latte",
+      "price": 330,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Americano",
+      "price": 315,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Flat White",
+      "price": 360,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Hazelnut Latte",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Vanilla Latte",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "White Chocolate Mocha Tall",
+      "price": 390,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Mocha",
+      "price": 385,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Caramel Macchiato",
+      "price": 405,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Signature Hot Chocolate",
+      "price": 350,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cold brew with Ginger Ale",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Zesty Orange Cold Brew",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Lychee Raspberry Refresher",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Strawberry Acai Lemonade",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Mango Dragonfruit Refresher",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Tamrind Shikanji Cold brew",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Alphonso Mango Cold Brew",
+      "price": 410,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Valencia Orange Peach Refresher",
+      "price": 340,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Americano with Veg Butter Croissant",
+      "price": 540,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cappuccino with Veg Butter Croissant",
+      "price": 550,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Latte with Veg Butter Croissant",
+      "price": 550,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Americano with Spinach and Corn Sandwich",
+      "price": 530,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Cappuccino with Spinach and Corn Sandwich",
+      "price": 540,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    },
+    {
+      "name": "Tall Latte with Spinach and Corn Sandwich",
+      "price": 540,
+      "originalPrice": null,
+      "hasOffer": false,
+      "isBestseller": false
+    }
+  ]
+}

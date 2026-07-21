@@ -1,0 +1,42 @@
+[
+  {
+    "type": "type.googleapis.com/swiggy.gandalf.widgets.v2.TextBoxV2",
+    "id": null,
+    "title": null,
+    "keys": [
+      "@type",
+      "text",
+      "headerStyling"
+    ]
+  },
+  {
+    "type": "type.googleapis.com/swiggy.gandalf.widgets.v2.RestaurantBlTab",
+    "id": null,
+    "title": null,
+    "keys": [
+      "@type",
+      "tabs"
+    ]
+  },
+  {
+    "type": "type.googleapis.com/swiggy.presentation.food.v2.Restaurant",
+    "id": null,
+    "title": null,
+    "keys": [
+      "@type",
+      "info",
+      "analytics"
+    ]
+  },
+  {
+    "type": "type.googleapis.com/swiggy.gandalf.widgets.v2.GridWidget",
+    "id": "offerCollectionWidget_UX4",
+    "title": null,
+    "keys": [
+      "@type",
+      "layout",
+      "id",
+      "gridElements"
+    ]
+  }
+]

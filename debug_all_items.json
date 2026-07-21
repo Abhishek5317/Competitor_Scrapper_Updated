@@ -1,0 +1,1278 @@
+[
+  {
+    "name": "Margherita",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Veggie Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Tandoori Paneer",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Country Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Veggie Supreme",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Sausage",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Murg Malai Chicken",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Supreme",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Triple Chicken Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 2 - Veg Pizza",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 2 - Non Veg Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Onion Capsicum",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Cheesy Spicy Delight",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Chilli Paneer Sizzle",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Chicken Pepperoni & Onion",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Classic Herbed Chicken & Capsicum",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Sprinkled Fries - New",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Spicy Baked Chicken Wings 4pc",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Brow-wow-nie",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Choco Volcano",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Margherita Ultimate Cheese Pizza",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Tandoori Paneer Ultimate Cheese Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Veggie Supreme Ultimate Cheese Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Chicken Sausage Ultimate Cheese Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Tikka Ultimate Cheese Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Triple Chicken Feast Ultimate Cheese Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Cheesy Pocket 2Pcs",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Indi Cheesy Pocket 2Pcs",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Double Cheese Margherita",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Schezwan Margherita",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Mexican Fiesta",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Bold BBQ Veggies",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Ultimate Tandoori Veggie",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Mazedar Makhni Paneer",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Margherita",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Corn & Cheese",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Veggie Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Spiced Paneer",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Tandoori Paneer",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Country Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Veggie Supreme",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Margherita Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Sausage & Sweet Corn.",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Dhabe Da Keema",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Sizzling Schezwan Chicken",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Nawabi Murg Makhni",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Sausage",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Murg Malai Chicken",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Tikka",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Chicken Pepperoni",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Chicken Supreme",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Chicken Tikka Supreme",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Triple Chicken Feast",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 2 - Veg Pizza",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 2 - Non Veg Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 4 - Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Create Your Flavour Fun Combo - Box Of 4 - Non Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Corn",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Onion Capsicum",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Spicy Sweet Corn, Onion, Green Chilli",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Cheesy Spicy Delight",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Chilli Paneer Sizzle",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Chicken Pepperoni & Onion",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Classic Herbed Chicken & Capsicum",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Cheese Garlic Bread",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Exotica Veggie Garlic Bread",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Classic Bread Stix",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Loaded Bread Stix",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Garlic Bread Spicy Supreme",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Jalapeno Pepper Dip",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Veg Mayonnaise Dip",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Cheezy Sprinkled Fries",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "BBQ Baked Chicken Wings 6pc",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "BBQ Baked Chicken Wings 4pc",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Sprinkled Fries - New",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Spicy Baked Chicken Wings 4pc",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Spicy Baked Chicken Wings 6pc",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Tomato Ketchup",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Loaded Veggie BBQ.",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Cheesy Cheese Veg.",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Loaded Chicken BBQ.",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Cheezy Cheese Chicken.",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Italian Red Sauce Pasta Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Creamy Tomato Mix Sauce Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Classic White Sauce Pasta Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Italian Red Sauce Pasta Non Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Creamy Tomato Mix Sauce Non Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Classic White Sauce Pasta Non Veg",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Masala Guava",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Pepsi Glass",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Mirinda Glass",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "7Up Glass",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Pepsi 475ml",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Pepsi Zero Sugar 300ml",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "EATRIGHT",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Water Bottle 1000ml",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Brow-wow-nie",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Choco Volcano",
+    "ribbon": {
+      "text": "Bestseller",
+      "textColor": "#ffffff",
+      "topBackgroundColor": "#d53d4c",
+      "bottomBackgroundColor": "#b02331"
+    },
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "bestseller",
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Ultimate Cheese Veg Pizza - Combo 2 (PER)",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Ultimate Cheese Non Veg Pizza - Combo 1 (PER)",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "1 Chicken Pepperoni PER Pizza +1 Nawabi Murgh Makhni PER",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "1 Mazedar Makhni Paneer PER Pizza + 1 Veggie Supreme PER",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "1 Nawabi Murg Makhni PER Pizza +1 Chicken Tikka Supreme PER",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "1 Ultimate Tandoori Veggie PER Pizza + 1 Mazedar Makhni Paneer PER",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Pizza Party Pack for 4 (Non Veg)",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Pizza Party Pack for 4 (Veg)",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Fiery Schezwan Veggie Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Paneer Makhni Masala Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Smokey BBQ Veggie Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Overloaded Veggies Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "VEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Keema Masala Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  },
+  {
+    "name": "Ultimate Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer",
+      "toprated"
+    ]
+  },
+  {
+    "name": "Tandoori Chicken Flatzz Pizza",
+    "ribbon": {},
+    "itemBadge": {},
+    "badgesV2": {},
+    "menuFilterIds": [
+      "NONVEG",
+      "offer"
+    ]
+  }
+]
